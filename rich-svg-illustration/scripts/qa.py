@@ -45,6 +45,8 @@ def main() -> int:
     ap.add_argument("--out", required=True, help="Where to write qa.json.")
     ap.add_argument("--width", type=int, default=1600)
     ap.add_argument("--max-elements", type=int, default=4000)
+    ap.add_argument("--richness", action="store_true",
+                    help="Also run check_richness.py and fold its findings in as warnings.")
     args = ap.parse_args()
 
     report = {"svg": args.svg, "steps": {}}
@@ -70,6 +72,16 @@ def main() -> int:
         idata = {"ok": False, "errors": ["Skipped inspection: render did not produce a PNG."], "warnings": []}
     report["steps"]["inspect"] = idata
 
+    # 4) richness (opt-in): structural "rich hero vs flat icon" sanity check.
+    rich_data = None
+    if args.richness and rdata.get("ok") and os.path.exists(args.png):
+        rcmd2 = [sys.executable, os.path.join(HERE, "check_richness.py"), args.svg,
+                 "--png", args.png, "--json"]
+        if args.plan:
+            rcmd2 += ["--plan", args.plan]
+        _, rich_data = run_json(rcmd2)
+        report["steps"]["richness"] = rich_data
+
     # ---- consolidate ----
     all_errors = (
         [f"[validate] {e}" for e in vdata.get("errors", [])]
@@ -79,6 +91,7 @@ def main() -> int:
     all_warnings = (
         [f"[validate] {w}" for w in vdata.get("warnings", [])]
         + [f"[inspect] {w}" for w in idata.get("warnings", [])]
+        + ([f"[richness] {i}" for i in rich_data.get("issues", [])] if rich_data else [])
     )
 
     report["ok"] = len(all_errors) == 0

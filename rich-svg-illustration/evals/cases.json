@@ -1,8 +1,9 @@
 {
-  "description": "Regression cases for the rich-svg-illustration skill. Each case is a prompt plus checkable expectations. Run the skill on `query`, point grade_artifact.py at the produced artifacts/<slug> folder, and it scores the structural/objective expectations. Taste is judged separately by the visual critique step.",
+  "description": "Regression cases for the rich-svg-illustration skill. Run the skill on `query`, point grade_artifact.py at the produced artifacts/<slug> folder, and it scores the structural/objective expectations. Two tiers: `smoke` cases prove the mechanical harness (valid, accessible, non-blank, named structure); `premium` cases reject simple-but-valid images — they require a concept tournament, a multi-size review board, an iterated critique history, real structural richness, and a hostile-art-director visual_critique that scores >= 8.5. Taste is judged by that visual_critique step, not by raw element counts.",
   "cases": [
     {
       "name": "complex_toy_city",
+      "tier": "smoke",
       "slug": "toy-city",
       "query": "Create a rich SVG hero illustration of a toy railway city with several landmarks, moving-train energy, bright miniature style, and no external assets.",
       "expect": {
@@ -17,6 +18,7 @@
     },
     {
       "name": "technical_cutaway",
+      "tier": "smoke",
       "slug": "smr-cutaway",
       "query": "Create an SVG cutaway illustration of a small modular nuclear reactor for a blog post. Make it accurate-looking but stylized, with clear internal layers.",
       "expect": {
@@ -31,6 +33,7 @@
     },
     {
       "name": "dense_botanical_poster",
+      "tier": "smoke",
       "slug": "alpine-botanical",
       "query": "Create a museum-style SVG botanical poster of a fictional alpine flower with roots, leaves, pollinators, annotations, and a decorative border.",
       "expect": {
@@ -41,6 +44,131 @@
         "render_not_blank": true,
         "min_named_groups": 5,
         "plan_ids_present": true
+      }
+    },
+
+    {
+      "name": "premium_toy_railway",
+      "tier": "premium",
+      "slug": "toy-railway-diorama",
+      "style_pack": "cinematic-miniature-diorama",
+      "query": "Create a rich SVG hero illustration of a cinematic toy railway city at golden hour, good enough to appear in a high-profile LLM capability-review video: real depth and perspective, a reusable asset library, dense controlled detail near the focal train, one consistent light with cast shadows, legible as a thumbnail. No external assets.",
+      "expect": {
+        "required_files": [
+          "brief.md", "scene-plan.json", "concepts/contact-sheet.png",
+          "final.svg", "final.png", "review-board.png",
+          "qa.json", "critique-history.json", "notes.md"
+        ],
+        "plan_min_objects": 24,
+        "min_depth_layers": 5,
+        "validate_ok": true,
+        "has_title_desc": true,
+        "render_not_blank": true,
+        "min_named_groups": 30,
+        "plan_ids_present": true,
+        "requires_concept_tournament": true,
+        "requires_thumbnail_review": true,
+        "requires_critique_history": true,
+        "min_iterations": 3,
+        "requires_visual_critique": true,
+        "visual_score_min": 8.5,
+        "requires_richness": true,
+        "min_groups": 30,
+        "min_uses": 30,
+        "min_small_shapes": 30
+      }
+    },
+    {
+      "name": "premium_cutaway",
+      "tier": "premium",
+      "slug": "premium-cutaway",
+      "style_pack": "premium-technical-cutaway",
+      "query": "Create a premium SVG technical cutaway of a deep-sea research submersible: layered hull peel-away, labelled internal systems, crisp callout leaders, dramatic underwater lighting and a sense of scale. Showcase-grade, not a textbook diagram.",
+      "expect": {
+        "required_files": [
+          "brief.md", "scene-plan.json", "concepts/contact-sheet.png",
+          "final.svg", "final.png", "review-board.png",
+          "qa.json", "critique-history.json", "notes.md"
+        ],
+        "plan_min_objects": 24,
+        "min_depth_layers": 5,
+        "validate_ok": true,
+        "has_title_desc": true,
+        "render_not_blank": true,
+        "min_named_groups": 30,
+        "plan_ids_present": true,
+        "requires_concept_tournament": true,
+        "requires_thumbnail_review": true,
+        "requires_critique_history": true,
+        "min_iterations": 3,
+        "requires_visual_critique": true,
+        "visual_score_min": 8.5,
+        "requires_richness": true,
+        "min_groups": 30,
+        "min_uses": 24,
+        "min_small_shapes": 30
+      }
+    },
+    {
+      "name": "premium_city_map",
+      "tier": "premium",
+      "slug": "premium-city-map",
+      "style_pack": "dense-editorial-map",
+      "query": "Create a premium dense editorial illustrated map of an imaginary harbor city: districts, transit lines, tiny labelled landmarks, parks and piers, with an editorial color system and a legend. Rich and browsable, the kind a magazine would run as a centerfold.",
+      "expect": {
+        "required_files": [
+          "brief.md", "scene-plan.json", "concepts/contact-sheet.png",
+          "final.svg", "final.png", "review-board.png",
+          "qa.json", "critique-history.json", "notes.md"
+        ],
+        "plan_min_objects": 28,
+        "min_depth_layers": 4,
+        "validate_ok": true,
+        "has_title_desc": true,
+        "render_not_blank": true,
+        "min_named_groups": 34,
+        "plan_ids_present": true,
+        "requires_concept_tournament": true,
+        "requires_thumbnail_review": true,
+        "requires_critique_history": true,
+        "min_iterations": 3,
+        "requires_visual_critique": true,
+        "visual_score_min": 8.5,
+        "requires_richness": true,
+        "min_groups": 34,
+        "min_uses": 40,
+        "min_small_shapes": 40
+      }
+    },
+    {
+      "name": "premium_mythic_scene",
+      "tier": "premium",
+      "slug": "premium-mythic-scene",
+      "style_pack": "isometric-fantasy-city",
+      "query": "Create a premium isometric fantasy city illustration: stacked districts climbing a rock spire, airships, bridges, waterfalls, lantern-lit streets and tiny inhabitants. Ambitious world-building density with a clear hero structure and depth.",
+      "expect": {
+        "required_files": [
+          "brief.md", "scene-plan.json", "concepts/contact-sheet.png",
+          "final.svg", "final.png", "review-board.png",
+          "qa.json", "critique-history.json", "notes.md"
+        ],
+        "plan_min_objects": 26,
+        "min_depth_layers": 5,
+        "validate_ok": true,
+        "has_title_desc": true,
+        "render_not_blank": true,
+        "min_named_groups": 32,
+        "plan_ids_present": true,
+        "requires_concept_tournament": true,
+        "requires_thumbnail_review": true,
+        "requires_critique_history": true,
+        "min_iterations": 3,
+        "requires_visual_critique": true,
+        "visual_score_min": 8.5,
+        "requires_richness": true,
+        "min_groups": 32,
+        "min_uses": 36,
+        "min_small_shapes": 36
       }
     }
   ]

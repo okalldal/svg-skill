@@ -61,6 +61,7 @@ def main() -> int:
     # scene plan object count + ids
     plan_path = os.path.join(art, "scene-plan.json")
     plan_objects = []
+    plan = {}
     if os.path.exists(plan_path):
         try:
             with open(plan_path, "r", encoding="utf-8") as fh:
@@ -71,6 +72,11 @@ def main() -> int:
     min_obj = expect.get("plan_min_objects")
     if min_obj is not None:
         check(f"plan:>= {min_obj} objects", len(plan_objects) >= min_obj, f"got {len(plan_objects)}")
+
+    min_depth = expect.get("min_depth_layers")
+    if min_depth is not None:
+        layers = (plan.get("composition", {}) or {}).get("depth_layers", []) or []
+        check(f"plan:>= {min_depth} depth layers", len(layers) >= min_depth, f"got {len(layers)}")
 
     # validate final.svg (with plan cross-check)
     final_svg = os.path.join(art, "final.svg")
@@ -96,14 +102,82 @@ def main() -> int:
         check("validate:ok", False, "final.svg missing")
 
     # render not blank
+    final_png = os.path.join(art, "final.png")
     if expect.get("render_not_blank"):
-        final_png = os.path.join(art, "final.png")
         if os.path.exists(final_png):
             idata = run_json([sys.executable, os.path.join(SCRIPTS, "inspect_png.py"), final_png, "--json"])
             blank = any("blank" in e for e in idata.get("errors", []))
             check("render:not-blank", not blank, "; ".join(idata.get("errors", [])))
         else:
             check("render:not-blank", False, "final.png missing")
+
+    # ---- premium gates ----
+    # load qa.json once for the visual-critique checks
+    qa = {}
+    qa_path = os.path.join(art, "qa.json")
+    if os.path.exists(qa_path):
+        try:
+            with open(qa_path, "r", encoding="utf-8") as fh:
+                qa = json.load(fh)
+        except json.JSONDecodeError:
+            pass
+    vc = qa.get("visual_critique") or {}
+
+    if expect.get("requires_visual_critique"):
+        check("visual:critique-present", isinstance(vc, dict) and bool(vc),
+              "qa.json has no visual_critique block")
+        check("visual:passes", vc.get("passes") is True, "visual_critique.passes is not true")
+        check("visual:no-major-issues", not (vc.get("major_issues") or []),
+              f"{len(vc.get('major_issues') or [])} major issue(s)")
+
+    vmin = expect.get("visual_score_min")
+    if vmin is not None:
+        score = vc.get("overall_score")
+        try:
+            ok = float(score) >= vmin
+        except (TypeError, ValueError):
+            ok = False
+        check(f"visual:overall_score >= {vmin}", ok, f"got {score}")
+        scores = vc.get("scores") or {}
+        low = {k: v for k, v in scores.items() if isinstance(v, (int, float)) and v < 7.5}
+        check("visual:no-category-below-7.5", not low,
+              ", ".join(f"{k}={v}" for k, v in sorted(low.items())))
+
+    if expect.get("requires_concept_tournament"):
+        sheet = any(os.path.exists(os.path.join(art, p)) for p in
+                    ("concepts/contact-sheet.png", "contact-sheet.png"))
+        check("process:concept-tournament", sheet, "no concepts/contact-sheet.png")
+
+    if expect.get("requires_thumbnail_review"):
+        check("process:review-board", os.path.exists(os.path.join(art, "review-board.png")),
+              "no review-board.png (multi-size review)")
+
+    if expect.get("requires_critique_history"):
+        ch = os.path.join(art, "critique-history.json")
+        ok = os.path.exists(ch) and os.path.getsize(ch) >= 16
+        n = 0
+        if ok:
+            try:
+                with open(ch, "r", encoding="utf-8") as fh:
+                    n = len(json.load(fh).get("iterations", []))
+            except json.JSONDecodeError:
+                ok = False
+        minit = expect.get("min_iterations", 2)
+        check(f"process:critique-history (>= {minit} iterations)", ok and n >= minit,
+              f"got {n} iteration(s)" if ok else "missing/invalid")
+
+    if expect.get("requires_richness"):
+        rcmd = [sys.executable, os.path.join(SCRIPTS, "check_richness.py"), final_svg, "--json"]
+        if os.path.exists(plan_path):
+            rcmd += ["--plan", plan_path]
+        if os.path.exists(final_png):
+            rcmd += ["--png", final_png]
+        for key, flag in (("min_groups", "--min-groups"), ("min_depth_layers", "--min-depth-layers"),
+                          ("min_uses", "--min-uses"), ("min_small_shapes", "--min-small-shapes")):
+            if expect.get(key) is not None:
+                rcmd += [flag, str(expect[key])]
+        rdata = run_json(rcmd)
+        check("richness:ok", rdata.get("richness_ok"), "; ".join(rdata.get("issues", [])[:3]))
 
     passed = sum(1 for _, ok, _ in checks if ok)
     total = len(checks)

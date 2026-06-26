@@ -1,0 +1,97 @@
+{
+  "canvas": { "width": 1600, "height": 1000, "viewBox": "0 0 1600 1000", "aspect": "8:5" },
+  "intent": {
+    "subject": "cinematic toy-railway city at golden hour",
+    "mood": "warm, handcrafted, alive, tilt-shift miniature",
+    "audience": "high-profile capability-review hero image",
+    "style": "tilt-shift miniature diorama, painterly-flat vector"
+  },
+  "composition": {
+    "focal_point": "red toy steam engine crossing the stone bridge, pulling three colourful carriages",
+    "camera": "slightly raised three-quarter view, not flat front elevation",
+    "depth_layers": ["sky", "far-hills", "skyline", "water", "bridge", "station", "train", "foreground", "overlay"],
+    "horizon_line": 560,
+    "vanishing_points": [[-600, 560], [2300, 560]],
+    "value_plan": "light warm sky up top, low-contrast hazy mid-distance, saturated focal train, darkest highest-contrast foreground mound and trees to frame the eye",
+    "silhouette_test": "engine + funnel + carriages and the clocktower must read as black shapes; bridge arches read as a row of voids",
+    "thumbnail_plan": "the red engine sits center-right at ~16% of width and stays the obvious focal point at 96-240px"
+  },
+  "style": {
+    "pack": "cinematic-miniature-diorama",
+    "genre": "golden-hour miniature railway diorama",
+    "shape_language": "rounded toy-like forms with crisp technical details on the bridge and train",
+    "line_policy": "no heavy outlines; separation by value and overlap; thin lines only for wires/trusses",
+    "texture_policy": "procedural brick + water-ripple patterns, concentrated near the focal midground",
+    "lighting": { "direction": "upper left", "shadow_color": "#2A2540", "highlight_color": "#FFF6D8" }
+  },
+  "detail_budget": {
+    "focal_objects": "high",
+    "midground": "medium",
+    "background": "low",
+    "minimum_story_details": 24
+  },
+  "asset_library": [
+    "window-symbol", "lit-window-symbol", "wheel-symbol", "tree-symbol",
+    "person-symbol", "lamppost-symbol", "cloud-symbol", "smoke-symbol",
+    "bird-symbol", "brick-pattern", "ripple-pattern"
+  ],
+  "review_gates": {
+    "thumbnail_px": [96, 240],
+    "minimum_visual_score": 8.5,
+    "must_recompose_below": 7.0
+  },
+  "palette": {
+    "sky": ["#E9B978", "#F6D7A2", "#FCEFD2"],
+    "atmosphere": ["#C2B49C", "#9AA7BE", "#8E9BB3"],
+    "water": ["#CFE0E2", "#8FAAB6"],
+    "focal": ["#C62828", "#F4C542"],
+    "carriages": ["#2A6FDB", "#43AA8B", "#F4A259"],
+    "ground": ["#6E8B4F", "#48602F"],
+    "neutral": ["#2B2D42", "#8D99AE"]
+  },
+  "objects": [
+    { "id": "sky", "layer": "sky", "bbox": [0, 0, 1600, 640], "visual_goal": "warm golden-hour gradient anchor", "svg_strategy": "full-bleed rect, vertical linearGradient" },
+    { "id": "sun", "layer": "sky", "bbox": [1000, 0, 480, 450], "visual_goal": "soft upper-right key light source", "svg_strategy": "radialGradient halo + bright disc" },
+    { "id": "clouds", "layer": "sky", "bbox": [200, 80, 1300, 300], "visual_goal": "a few warm clouds for atmosphere", "svg_strategy": "reused cloud-symbol at varied scale/opacity" },
+    { "id": "hills-far", "layer": "far-hills", "bbox": [0, 340, 1600, 300], "visual_goal": "lowest-contrast distant ridge", "svg_strategy": "soft path, desaturated gradient" },
+    { "id": "hills-mid", "layer": "far-hills", "bbox": [0, 450, 1600, 210], "visual_goal": "second depth step toward the city", "svg_strategy": "overlapping path, slightly darker gradient" },
+    { "id": "ridge-trees", "layer": "far-hills", "bbox": [60, 470, 1500, 80], "visual_goal": "tiny low-contrast trees for scale on the ridge", "svg_strategy": "reused tree-symbol at low opacity" },
+    { "id": "building-3", "layer": "skyline", "bbox": [320, 300, 150, 360], "visual_goal": "tallest hazy tower, atmospheric blue-violet", "svg_strategy": "rect + reused window-symbol grid, some lit" },
+    { "id": "building-8", "layer": "skyline", "bbox": [1260, 330, 140, 330], "visual_goal": "right-side skyline mass balancing the clocktower", "svg_strategy": "rect + reused window grid" },
+    { "id": "water", "layer": "water", "bbox": [0, 640, 1600, 360], "visual_goal": "calm river receiving sky light", "svg_strategy": "rect with vertical gradient" },
+    { "id": "water-reflections", "layer": "water", "bbox": [0, 660, 1600, 300], "visual_goal": "soft horizontal ripples", "svg_strategy": "ripple-pattern fill" },
+    { "id": "sun-reflection", "layer": "water", "bbox": [1150, 644, 180, 300], "visual_goal": "warm sun column on the water", "svg_strategy": "trapezoid path, low opacity warm fill" },
+    { "id": "bridge-deck", "layer": "bridge", "bbox": [280, 560, 1040, 34], "visual_goal": "the deck the train rides", "svg_strategy": "rounded rect + highlight strip" },
+    { "id": "bridge-arches", "layer": "bridge", "bbox": [330, 596, 940, 110], "visual_goal": "row of stone arches reading as voids", "svg_strategy": "quadratic arch strokes between piers" },
+    { "id": "bridge-piers", "layer": "bridge", "bbox": [330, 590, 940, 134], "visual_goal": "brick piers grounding the span in the water", "svg_strategy": "brick-pattern rects" },
+    { "id": "bridge-trusses", "layer": "bridge", "bbox": [560, 470, 480, 90], "visual_goal": "steel truss for structural complexity over the focal span", "svg_strategy": "zig-zag + vertical line lattice" },
+    { "id": "station-building", "layer": "station", "bbox": [70, 470, 300, 250], "visual_goal": "left architectural anchor", "svg_strategy": "brick-pattern rect + lit windows" },
+    { "id": "station-roof", "layer": "station", "bbox": [52, 452, 336, 34], "visual_goal": "terracotta roof cap", "svg_strategy": "rounded rect + highlight" },
+    { "id": "clocktower", "layer": "station", "bbox": [292, 270, 90, 230], "visual_goal": "vertical silhouette landmark", "svg_strategy": "brick tower, peaked roof, clock face" },
+    { "id": "platform-crowd", "layer": "station", "bbox": [110, 688, 400, 30], "visual_goal": "tiny waiting figures for story + scale", "svg_strategy": "reused person-symbol row" },
+    { "id": "rails", "layer": "train", "bbox": [280, 553, 1040, 20], "visual_goal": "leading lines across the deck", "svg_strategy": "thin rects + reused sleepers" },
+    { "id": "train-engine", "layer": "train", "bbox": [600, 426, 250, 160], "visual_goal": "focal subject: strongest saturation + contrast", "svg_strategy": "rounded body gradient, cab, funnel, gold trim, reused wheels/windows" },
+    { "id": "train-cab", "layer": "train", "bbox": [608, 436, 92, 60], "visual_goal": "darker cab reading against the sky", "svg_strategy": "rounded rect + lit windows" },
+    { "id": "smoke-plumes", "layer": "train", "bbox": [800, 286, 220, 180], "visual_goal": "motion + diagonal lift toward the sun", "svg_strategy": "reused smoke-symbol, rising scale, falling opacity" },
+    { "id": "carriage-1", "layer": "train", "bbox": [862, 486, 190, 90], "visual_goal": "rhythm/repetition, blue", "svg_strategy": "reused carriage body + wheels + windows" },
+    { "id": "carriage-2", "layer": "train", "bbox": [1066, 486, 190, 90], "visual_goal": "rhythm/repetition, green", "svg_strategy": "reused carriage body + wheels + windows" },
+    { "id": "carriage-3", "layer": "train", "bbox": [1270, 486, 190, 90], "visual_goal": "rhythm/repetition, orange", "svg_strategy": "reused carriage body + wheels + windows" },
+    { "id": "foreground-mound", "layer": "foreground", "bbox": [0, 760, 1600, 240], "visual_goal": "darkest, highest-contrast frame at the base", "svg_strategy": "path with gradient + highlight rim" },
+    { "id": "foreground-trees", "layer": "foreground", "bbox": [70, 700, 1500, 220], "visual_goal": "large scale-cue trees framing left and right", "svg_strategy": "reused tree-symbol at large scale + cast shadows" },
+    { "id": "foreground-fence", "layer": "foreground", "bbox": [20, 868, 1580, 56], "visual_goal": "leading picket line + depth cue", "svg_strategy": "repeated posts + rails" },
+    { "id": "lampposts", "layer": "foreground", "bbox": [470, 744, 700, 113], "visual_goal": "practical warm lights + vertical rhythm", "svg_strategy": "reused lamppost-symbol with glow" },
+    { "id": "tiny-signage", "layer": "foreground", "bbox": [690, 900, 60, 64], "visual_goal": "local story detail near the focus", "svg_strategy": "sign board + post" },
+    { "id": "birds", "layer": "overlay", "bbox": [300, 140, 850, 90], "visual_goal": "fine silhouette detail in the sky", "svg_strategy": "reused bird-symbol at varied scale" },
+    { "id": "atmos-haze", "layer": "overlay", "bbox": [0, 420, 1600, 240], "visual_goal": "atmospheric depth band over the mid-distance", "svg_strategy": "gradient rect, transparent to warm" },
+    { "id": "vignette-rect", "layer": "overlay", "bbox": [0, 0, 1600, 1000], "visual_goal": "tilt-shift focus pull to the center", "svg_strategy": "radial vignette overlay" }
+  ],
+  "acceptance_criteria": [
+    "standalone valid SVG, no external assets",
+    "red engine is the obvious focal point at full size and at 96-240px",
+    "five-plus readable depth layers from hazy distance to dark framed foreground",
+    "a reused asset library (windows, wheels, trees, people, clouds, smoke) — not copy-pasted shapes",
+    "one consistent upper-left light with cast shadows under train, station and trees",
+    "30+ named, editable groups",
+    "visual critique overall_score >= 8.5 with no category below 7.5"
+  ]
+}

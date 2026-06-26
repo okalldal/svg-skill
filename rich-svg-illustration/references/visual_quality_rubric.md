@@ -1,8 +1,26 @@
 # Visual quality rubric
 
 The bar a finished illustration must clear. Use it two ways: as a self-check
-while iterating, and as the checklist behind the vision-model critique
-(`critique_prompt.md`). Score honestly — "it renders" is not "it's good".
+while iterating, and as the checklist behind the hostile-art-director critique
+(`critique_prompt.md`). Score honestly — "it renders" is not "it's good", and
+"nice but generic" is not a pass.
+
+## Scoring (0–10 per category, the critique scores all ten)
+- **0–4** broken / amateur. **5–6** competent clip-art, the obvious first idea.
+- **7** competent but unremarkable — a skeptic keeps scrolling. **This does not pass.**
+- **8.5+** a skeptic stops scrolling: original concept, real depth, controlled
+  density, designed light, legible thumbnail.
+
+**Passing threshold (all must hold):** `overall_score >= 8.5`, no category below
+`7.5`, no major issues, and the critique's `decision == "E"` (ship). Categories:
+concept, composition, focal_point, silhouette, depth, detail_density, lighting,
+craft, thumbnail_readability, skeptic_appeal.
+
+## Recompose, don't repair (the most important gate)
+If `composition`, `focal_point`, `silhouette`, or `depth` scores **below 7**, do
+**not** patch details — start a **new composition draft** from the same brief.
+Adding windows, grass, and sparkles to a compositionally weak image just polishes
+the wrong thing. Only descend into detail/lighting/polish once the bones score 7+.
 
 ## Pass/fail gates (must all be true to ship)
 1. **Recognizable** — a first-time viewer names the subject within ~2 seconds.

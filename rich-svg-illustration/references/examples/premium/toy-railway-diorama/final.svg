@@ -1,0 +1,644 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="ttl dsc">
+<title id="ttl">Cinematic toy-railway diorama at golden hour</title>
+<desc id="dsc">A tilt-shift miniature city scene: a warm golden-hour sky over distant blue hills, a hazy skyline of lit windows, a calm river, a stone arch bridge with steel trusses carrying a red toy steam engine and three colourful carriages past a clocktower station, with foreground trees, lampposts, fences and tiny figures, lit from the upper left with long cast shadows.</desc>
+<defs>
+  <linearGradient id="sky-grad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#E9B978"/>
+    <stop offset="0.45" stop-color="#F6D7A2"/>
+    <stop offset="1" stop-color="#FCEFD2"/>
+  </linearGradient>
+  <radialGradient id="sun-grad" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#FFF6DC"/>
+    <stop offset="0.5" stop-color="#FFE7AE" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#FFE7AE" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="hill-far" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#CDBEA6"/><stop offset="1" stop-color="#C2B49C"/>
+  </linearGradient>
+  <linearGradient id="hill-mid" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#B3A585"/><stop offset="1" stop-color="#A2946F"/>
+  </linearGradient>
+  <linearGradient id="water-grad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#CFE0E2"/>
+    <stop offset="0.5" stop-color="#AEC6CE"/>
+    <stop offset="1" stop-color="#8FAAB6"/>
+  </linearGradient>
+  <linearGradient id="train-grad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#E5433B"/><stop offset="1" stop-color="#B71E1E"/>
+  </linearGradient>
+  <linearGradient id="ground-grad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#6E8B4F"/><stop offset="1" stop-color="#48602F"/>
+  </linearGradient>
+  <linearGradient id="haze-grad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FCEFD2" stop-opacity="0.0"/>
+    <stop offset="1" stop-color="#EBD3A8" stop-opacity="0.55"/>
+  </linearGradient>
+  <radialGradient id="vignette" cx="0.5" cy="0.46" r="0.75">
+    <stop offset="0.62" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#241830" stop-opacity="0.30"/>
+  </radialGradient>
+
+  <pattern id="brick-pattern" width="22" height="12" patternUnits="userSpaceOnUse">
+    <rect width="22" height="12" fill="#C79A66"/>
+    <path d="M0 0H22M0 6H22M0 0V6M11 6V12M22 0V6" stroke="#A87B49" stroke-width="1.2"/>
+  </pattern>
+  <pattern id="ripple-pattern" width="120" height="18" patternUnits="userSpaceOnUse">
+    <path d="M0 9 Q30 2 60 9 T120 9" fill="none" stroke="#E8D2A0" stroke-width="2" stroke-opacity="0.5"/>
+    <path d="M0 14 Q30 8 60 14 T120 14" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-opacity="0.35"/>
+  </pattern>
+
+  <symbol id="window-symbol" viewBox="0 0 10 14">
+    <rect width="10" height="14" rx="1.4" fill="#6E7C99"/>
+    <rect x="1.4" y="1.4" width="7.2" height="11.2" rx="1" fill="#8B98B4"/>
+  </symbol>
+  <symbol id="lit-window-symbol" viewBox="0 0 10 14">
+    <rect width="10" height="14" rx="1.4" fill="#C99A52"/>
+    <rect x="1.4" y="1.4" width="7.2" height="11.2" rx="1" fill="#FFD27A"/>
+  </symbol>
+  <symbol id="wheel-symbol" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="19" fill="#23263A"/>
+    <circle cx="20" cy="20" r="11" fill="#3C4258"/>
+    <circle cx="20" cy="20" r="4.5" fill="#9AA6BC"/>
+    <g stroke="#9AA6BC" stroke-width="2">
+      <line x1="20" y1="9" x2="20" y2="31"/><line x1="9" y1="20" x2="31" y2="20"/>
+      <line x1="12" y1="12" x2="28" y2="28"/><line x1="28" y1="12" x2="12" y2="28"/>
+    </g>
+  </symbol>
+  <symbol id="tree-symbol" viewBox="0 0 60 90">
+    <rect x="26" y="52" width="8" height="34" rx="3" fill="#6B4B2E"/>
+    <path d="M30 4C14 14 10 36 16 50C24 60 36 60 44 50C50 36 46 14 30 4Z" fill="#4F7340"/>
+    <path d="M30 4C24 16 22 34 26 50C30 56 30 56 30 56C30 40 30 20 30 4Z" fill="#3E5E34"/>
+    <path d="M30 10C40 22 42 38 38 50" fill="none" stroke="#6E8B5A" stroke-width="2" stroke-opacity="0.6"/>
+  </symbol>
+  <symbol id="person-symbol" viewBox="0 0 14 30">
+    <circle cx="7" cy="5" r="4" fill="#2B2D42"/>
+    <rect x="3" y="9" width="8" height="14" rx="3" fill="#3A6E8F"/>
+    <rect x="3.5" y="20" width="3" height="9" rx="1.4" fill="#2B2D42"/>
+    <rect x="7.5" y="20" width="3" height="9" rx="1.4" fill="#2B2D42"/>
+  </symbol>
+  <symbol id="lamppost-symbol" viewBox="0 0 24 80">
+    <rect x="10" y="14" width="4" height="64" rx="2" fill="#23263A"/>
+    <path d="M12 14c0-7 9-6 9-11" fill="none" stroke="#23263A" stroke-width="4"/>
+    <circle cx="21" cy="3" r="6" fill="#FFD27A"/>
+    <circle cx="21" cy="3" r="11" fill="#FFD27A" fill-opacity="0.25"/>
+  </symbol>
+  <symbol id="cloud-symbol" viewBox="0 0 120 50">
+    <g fill="#FFFFFF" fill-opacity="0.85">
+      <ellipse cx="34" cy="32" rx="34" ry="16"/><ellipse cx="66" cy="26" rx="30" ry="18"/>
+      <ellipse cx="92" cy="33" rx="26" ry="14"/>
+    </g>
+  </symbol>
+  <symbol id="smoke-symbol" viewBox="0 0 60 60">
+    <circle cx="30" cy="30" r="26" fill="#EDE3D6"/>
+    <circle cx="22" cy="24" r="16" fill="#FBF5EC" fill-opacity="0.8"/>
+  </symbol>
+  <symbol id="bird-symbol" viewBox="0 0 30 12">
+    <path d="M1 10 Q8 1 15 8 Q22 1 29 10" fill="none" stroke="#3A2E3F" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+</defs>
+
+<g id="layer-sky">
+<rect id="sky" x="0" y="0" width="1600" height="640" fill="url(#sky-grad)"/>
+<circle id="sun" cx="1240" cy="210" r="240" fill="url(#sun-grad)"/>
+<circle cx="1240" cy="210" r="58" fill="#FFF7E2"/>
+<g id="clouds">
+<use href="#cloud-symbol" x="230" y="120" width="204" height="85" opacity="0.9"/>
+<use href="#cloud-symbol" x="560" y="80" width="144" height="60" opacity="0.8"/>
+<use href="#cloud-symbol" x="880" y="150" width="168" height="70" opacity="0.7"/>
+<use href="#cloud-symbol" x="1430" y="330" width="120" height="50" opacity="0.6"/>
+</g>
+</g>
+<g id="layer-far-hills">
+<path id="hills-far" d="M0 470 Q260 360 540 430 Q820 500 1080 410 Q1320 340 1600 440 L1600 640 L0 640 Z" fill="url(#hill-far)"/>
+<path id="hills-mid" d="M0 540 Q300 450 620 520 Q900 580 1180 500 Q1400 450 1600 530 L1600 660 L0 660 Z" fill="url(#hill-mid)"/>
+<g id="ridge-trees">
+<use href="#tree-symbol" x="60" y="470" width="34" height="51" opacity="0.45"/>
+<use href="#tree-symbol" x="184" y="478" width="34" height="51" opacity="0.45"/>
+<use href="#tree-symbol" x="308" y="486" width="34" height="51" opacity="0.45"/>
+<use href="#tree-symbol" x="390" y="494" width="34" height="51" opacity="0.45"/>
+<use href="#tree-symbol" x="514" y="470" width="34" height="51" opacity="0.45"/>
+<use href="#tree-symbol" x="638" y="478" width="34" height="51" opacity="0.45"/>
+<use href="#tree-symbol" x="720" y="486" width="34" height="51" opacity="0.45"/>
+<use href="#tree-symbol" x="844" y="494" width="34" height="51" opacity="0.45"/>
+<use href="#tree-symbol" x="968" y="470" width="34" height="51" opacity="0.45"/>
+<use href="#tree-symbol" x="1050" y="478" width="34" height="51" opacity="0.45"/>
+<use href="#tree-symbol" x="1174" y="486" width="34" height="51" opacity="0.45"/>
+<use href="#tree-symbol" x="1298" y="494" width="34" height="51" opacity="0.45"/>
+<use href="#tree-symbol" x="1380" y="470" width="34" height="51" opacity="0.45"/>
+<use href="#tree-symbol" x="1504" y="478" width="34" height="51" opacity="0.45"/>
+</g>
+</g>
+<g id="layer-skyline">
+<g id="building-1">
+<rect x="90" y="360" width="120" height="300" fill="#9AA7BE"/>
+<rect x="90" y="360" width="120" height="14" fill="#FFFFFF" fill-opacity="0.18"/>
+<g id="windows-b1">
+<use href="#window-symbol" x="104" y="384" width="10" height="14"/>
+<use href="#window-symbol" x="138" y="384" width="10" height="14"/>
+<use href="#window-symbol" x="172" y="384" width="10" height="14"/>
+<use href="#lit-window-symbol" x="104" y="424" width="10" height="14"/>
+<use href="#window-symbol" x="138" y="424" width="10" height="14"/>
+<use href="#window-symbol" x="172" y="424" width="10" height="14"/>
+<use href="#window-symbol" x="104" y="464" width="10" height="14"/>
+<use href="#lit-window-symbol" x="138" y="464" width="10" height="14"/>
+<use href="#window-symbol" x="172" y="464" width="10" height="14"/>
+<use href="#window-symbol" x="104" y="504" width="10" height="14"/>
+<use href="#window-symbol" x="138" y="504" width="10" height="14"/>
+<use href="#lit-window-symbol" x="172" y="504" width="10" height="14"/>
+<use href="#window-symbol" x="104" y="544" width="10" height="14"/>
+<use href="#window-symbol" x="138" y="544" width="10" height="14"/>
+<use href="#window-symbol" x="172" y="544" width="10" height="14"/>
+<use href="#lit-window-symbol" x="104" y="584" width="10" height="14"/>
+<use href="#window-symbol" x="138" y="584" width="10" height="14"/>
+<use href="#window-symbol" x="172" y="584" width="10" height="14"/>
+<use href="#window-symbol" x="104" y="624" width="10" height="14"/>
+<use href="#lit-window-symbol" x="138" y="624" width="10" height="14"/>
+<use href="#window-symbol" x="172" y="624" width="10" height="14"/>
+</g>
+</g>
+<g id="building-2">
+<rect x="220" y="420" width="90" height="240" fill="#8E9BB3"/>
+<rect x="220" y="420" width="90" height="14" fill="#FFFFFF" fill-opacity="0.18"/>
+<g id="windows-b2">
+<use href="#window-symbol" x="234" y="444" width="10" height="14"/>
+<use href="#window-symbol" x="268" y="444" width="10" height="14"/>
+<use href="#window-symbol" x="234" y="484" width="10" height="14"/>
+<use href="#lit-window-symbol" x="268" y="484" width="10" height="14"/>
+<use href="#window-symbol" x="234" y="524" width="10" height="14"/>
+<use href="#window-symbol" x="268" y="524" width="10" height="14"/>
+<use href="#window-symbol" x="234" y="564" width="10" height="14"/>
+<use href="#lit-window-symbol" x="268" y="564" width="10" height="14"/>
+<use href="#window-symbol" x="234" y="604" width="10" height="14"/>
+<use href="#window-symbol" x="268" y="604" width="10" height="14"/>
+<use href="#window-symbol" x="234" y="644" width="10" height="14"/>
+<use href="#lit-window-symbol" x="268" y="644" width="10" height="14"/>
+</g>
+</g>
+<g id="building-3">
+<rect x="320" y="300" width="150" height="360" fill="#A4B0C6"/>
+<rect x="320" y="300" width="150" height="14" fill="#FFFFFF" fill-opacity="0.18"/>
+<g id="windows-b3">
+<use href="#window-symbol" x="334" y="324" width="10" height="14"/>
+<use href="#window-symbol" x="368" y="324" width="10" height="14"/>
+<use href="#window-symbol" x="402" y="324" width="10" height="14"/>
+<use href="#lit-window-symbol" x="436" y="324" width="10" height="14"/>
+<use href="#window-symbol" x="334" y="364" width="10" height="14"/>
+<use href="#window-symbol" x="368" y="364" width="10" height="14"/>
+<use href="#window-symbol" x="402" y="364" width="10" height="14"/>
+<use href="#lit-window-symbol" x="436" y="364" width="10" height="14"/>
+<use href="#window-symbol" x="334" y="404" width="10" height="14"/>
+<use href="#window-symbol" x="368" y="404" width="10" height="14"/>
+<use href="#window-symbol" x="402" y="404" width="10" height="14"/>
+<use href="#lit-window-symbol" x="436" y="404" width="10" height="14"/>
+<use href="#window-symbol" x="334" y="444" width="10" height="14"/>
+<use href="#window-symbol" x="368" y="444" width="10" height="14"/>
+<use href="#window-symbol" x="402" y="444" width="10" height="14"/>
+<use href="#lit-window-symbol" x="436" y="444" width="10" height="14"/>
+<use href="#window-symbol" x="334" y="484" width="10" height="14"/>
+<use href="#window-symbol" x="368" y="484" width="10" height="14"/>
+<use href="#window-symbol" x="402" y="484" width="10" height="14"/>
+<use href="#lit-window-symbol" x="436" y="484" width="10" height="14"/>
+<use href="#window-symbol" x="334" y="524" width="10" height="14"/>
+<use href="#window-symbol" x="368" y="524" width="10" height="14"/>
+<use href="#window-symbol" x="402" y="524" width="10" height="14"/>
+<use href="#lit-window-symbol" x="436" y="524" width="10" height="14"/>
+<use href="#window-symbol" x="334" y="564" width="10" height="14"/>
+<use href="#window-symbol" x="368" y="564" width="10" height="14"/>
+<use href="#window-symbol" x="402" y="564" width="10" height="14"/>
+<use href="#lit-window-symbol" x="436" y="564" width="10" height="14"/>
+<use href="#window-symbol" x="334" y="604" width="10" height="14"/>
+<use href="#window-symbol" x="368" y="604" width="10" height="14"/>
+<use href="#window-symbol" x="402" y="604" width="10" height="14"/>
+<use href="#lit-window-symbol" x="436" y="604" width="10" height="14"/>
+<use href="#window-symbol" x="334" y="644" width="10" height="14"/>
+<use href="#window-symbol" x="368" y="644" width="10" height="14"/>
+<use href="#window-symbol" x="402" y="644" width="10" height="14"/>
+<use href="#lit-window-symbol" x="436" y="644" width="10" height="14"/>
+</g>
+</g>
+<g id="building-4">
+<rect x="480" y="400" width="110" height="260" fill="#94A1B8"/>
+<rect x="480" y="400" width="110" height="14" fill="#FFFFFF" fill-opacity="0.18"/>
+<g id="windows-b4">
+<use href="#window-symbol" x="494" y="424" width="10" height="14"/>
+<use href="#window-symbol" x="528" y="424" width="10" height="14"/>
+<use href="#window-symbol" x="562" y="424" width="10" height="14"/>
+<use href="#lit-window-symbol" x="494" y="464" width="10" height="14"/>
+<use href="#window-symbol" x="528" y="464" width="10" height="14"/>
+<use href="#window-symbol" x="562" y="464" width="10" height="14"/>
+<use href="#window-symbol" x="494" y="504" width="10" height="14"/>
+<use href="#lit-window-symbol" x="528" y="504" width="10" height="14"/>
+<use href="#window-symbol" x="562" y="504" width="10" height="14"/>
+<use href="#window-symbol" x="494" y="544" width="10" height="14"/>
+<use href="#window-symbol" x="528" y="544" width="10" height="14"/>
+<use href="#lit-window-symbol" x="562" y="544" width="10" height="14"/>
+<use href="#window-symbol" x="494" y="584" width="10" height="14"/>
+<use href="#window-symbol" x="528" y="584" width="10" height="14"/>
+<use href="#window-symbol" x="562" y="584" width="10" height="14"/>
+<use href="#lit-window-symbol" x="494" y="624" width="10" height="14"/>
+<use href="#window-symbol" x="528" y="624" width="10" height="14"/>
+<use href="#window-symbol" x="562" y="624" width="10" height="14"/>
+</g>
+</g>
+<g id="building-5">
+<rect x="610" y="340" width="130" height="320" fill="#9FACC2"/>
+<rect x="610" y="340" width="130" height="14" fill="#FFFFFF" fill-opacity="0.18"/>
+<g id="windows-b5">
+<use href="#window-symbol" x="624" y="364" width="10" height="14"/>
+<use href="#window-symbol" x="658" y="364" width="10" height="14"/>
+<use href="#window-symbol" x="692" y="364" width="10" height="14"/>
+<use href="#lit-window-symbol" x="624" y="404" width="10" height="14"/>
+<use href="#window-symbol" x="658" y="404" width="10" height="14"/>
+<use href="#window-symbol" x="692" y="404" width="10" height="14"/>
+<use href="#window-symbol" x="624" y="444" width="10" height="14"/>
+<use href="#lit-window-symbol" x="658" y="444" width="10" height="14"/>
+<use href="#window-symbol" x="692" y="444" width="10" height="14"/>
+<use href="#window-symbol" x="624" y="484" width="10" height="14"/>
+<use href="#window-symbol" x="658" y="484" width="10" height="14"/>
+<use href="#lit-window-symbol" x="692" y="484" width="10" height="14"/>
+<use href="#window-symbol" x="624" y="524" width="10" height="14"/>
+<use href="#window-symbol" x="658" y="524" width="10" height="14"/>
+<use href="#window-symbol" x="692" y="524" width="10" height="14"/>
+<use href="#lit-window-symbol" x="624" y="564" width="10" height="14"/>
+<use href="#window-symbol" x="658" y="564" width="10" height="14"/>
+<use href="#window-symbol" x="692" y="564" width="10" height="14"/>
+<use href="#window-symbol" x="624" y="604" width="10" height="14"/>
+<use href="#lit-window-symbol" x="658" y="604" width="10" height="14"/>
+<use href="#window-symbol" x="692" y="604" width="10" height="14"/>
+<use href="#window-symbol" x="624" y="644" width="10" height="14"/>
+<use href="#window-symbol" x="658" y="644" width="10" height="14"/>
+<use href="#lit-window-symbol" x="692" y="644" width="10" height="14"/>
+</g>
+</g>
+<g id="building-6">
+<rect x="760" y="420" width="100" height="240" fill="#8B98B0"/>
+<rect x="760" y="420" width="100" height="14" fill="#FFFFFF" fill-opacity="0.18"/>
+<g id="windows-b6">
+<use href="#window-symbol" x="774" y="444" width="10" height="14"/>
+<use href="#window-symbol" x="808" y="444" width="10" height="14"/>
+<use href="#window-symbol" x="774" y="484" width="10" height="14"/>
+<use href="#lit-window-symbol" x="808" y="484" width="10" height="14"/>
+<use href="#window-symbol" x="774" y="524" width="10" height="14"/>
+<use href="#window-symbol" x="808" y="524" width="10" height="14"/>
+<use href="#window-symbol" x="774" y="564" width="10" height="14"/>
+<use href="#lit-window-symbol" x="808" y="564" width="10" height="14"/>
+<use href="#window-symbol" x="774" y="604" width="10" height="14"/>
+<use href="#window-symbol" x="808" y="604" width="10" height="14"/>
+<use href="#window-symbol" x="774" y="644" width="10" height="14"/>
+<use href="#lit-window-symbol" x="808" y="644" width="10" height="14"/>
+</g>
+</g>
+<g id="building-7">
+<rect x="1130" y="380" width="120" height="280" fill="#9AA7BE"/>
+<rect x="1130" y="380" width="120" height="14" fill="#FFFFFF" fill-opacity="0.18"/>
+<g id="windows-b7">
+<use href="#window-symbol" x="1144" y="404" width="10" height="14"/>
+<use href="#window-symbol" x="1178" y="404" width="10" height="14"/>
+<use href="#window-symbol" x="1212" y="404" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1144" y="444" width="10" height="14"/>
+<use href="#window-symbol" x="1178" y="444" width="10" height="14"/>
+<use href="#window-symbol" x="1212" y="444" width="10" height="14"/>
+<use href="#window-symbol" x="1144" y="484" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1178" y="484" width="10" height="14"/>
+<use href="#window-symbol" x="1212" y="484" width="10" height="14"/>
+<use href="#window-symbol" x="1144" y="524" width="10" height="14"/>
+<use href="#window-symbol" x="1178" y="524" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1212" y="524" width="10" height="14"/>
+<use href="#window-symbol" x="1144" y="564" width="10" height="14"/>
+<use href="#window-symbol" x="1178" y="564" width="10" height="14"/>
+<use href="#window-symbol" x="1212" y="564" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1144" y="604" width="10" height="14"/>
+<use href="#window-symbol" x="1178" y="604" width="10" height="14"/>
+<use href="#window-symbol" x="1212" y="604" width="10" height="14"/>
+<use href="#window-symbol" x="1144" y="644" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1178" y="644" width="10" height="14"/>
+<use href="#window-symbol" x="1212" y="644" width="10" height="14"/>
+</g>
+</g>
+<g id="building-8">
+<rect x="1260" y="330" width="140" height="330" fill="#A4B0C6"/>
+<rect x="1260" y="330" width="140" height="14" fill="#FFFFFF" fill-opacity="0.18"/>
+<g id="windows-b8">
+<use href="#window-symbol" x="1274" y="354" width="10" height="14"/>
+<use href="#window-symbol" x="1308" y="354" width="10" height="14"/>
+<use href="#window-symbol" x="1342" y="354" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1376" y="354" width="10" height="14"/>
+<use href="#window-symbol" x="1274" y="394" width="10" height="14"/>
+<use href="#window-symbol" x="1308" y="394" width="10" height="14"/>
+<use href="#window-symbol" x="1342" y="394" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1376" y="394" width="10" height="14"/>
+<use href="#window-symbol" x="1274" y="434" width="10" height="14"/>
+<use href="#window-symbol" x="1308" y="434" width="10" height="14"/>
+<use href="#window-symbol" x="1342" y="434" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1376" y="434" width="10" height="14"/>
+<use href="#window-symbol" x="1274" y="474" width="10" height="14"/>
+<use href="#window-symbol" x="1308" y="474" width="10" height="14"/>
+<use href="#window-symbol" x="1342" y="474" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1376" y="474" width="10" height="14"/>
+<use href="#window-symbol" x="1274" y="514" width="10" height="14"/>
+<use href="#window-symbol" x="1308" y="514" width="10" height="14"/>
+<use href="#window-symbol" x="1342" y="514" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1376" y="514" width="10" height="14"/>
+<use href="#window-symbol" x="1274" y="554" width="10" height="14"/>
+<use href="#window-symbol" x="1308" y="554" width="10" height="14"/>
+<use href="#window-symbol" x="1342" y="554" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1376" y="554" width="10" height="14"/>
+<use href="#window-symbol" x="1274" y="594" width="10" height="14"/>
+<use href="#window-symbol" x="1308" y="594" width="10" height="14"/>
+<use href="#window-symbol" x="1342" y="594" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1376" y="594" width="10" height="14"/>
+<use href="#window-symbol" x="1274" y="634" width="10" height="14"/>
+<use href="#window-symbol" x="1308" y="634" width="10" height="14"/>
+<use href="#window-symbol" x="1342" y="634" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1376" y="634" width="10" height="14"/>
+</g>
+</g>
+<g id="building-9">
+<rect x="1410" y="400" width="120" height="260" fill="#94A1B8"/>
+<rect x="1410" y="400" width="120" height="14" fill="#FFFFFF" fill-opacity="0.18"/>
+<g id="windows-b9">
+<use href="#window-symbol" x="1424" y="424" width="10" height="14"/>
+<use href="#window-symbol" x="1458" y="424" width="10" height="14"/>
+<use href="#window-symbol" x="1492" y="424" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1424" y="464" width="10" height="14"/>
+<use href="#window-symbol" x="1458" y="464" width="10" height="14"/>
+<use href="#window-symbol" x="1492" y="464" width="10" height="14"/>
+<use href="#window-symbol" x="1424" y="504" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1458" y="504" width="10" height="14"/>
+<use href="#window-symbol" x="1492" y="504" width="10" height="14"/>
+<use href="#window-symbol" x="1424" y="544" width="10" height="14"/>
+<use href="#window-symbol" x="1458" y="544" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1492" y="544" width="10" height="14"/>
+<use href="#window-symbol" x="1424" y="584" width="10" height="14"/>
+<use href="#window-symbol" x="1458" y="584" width="10" height="14"/>
+<use href="#window-symbol" x="1492" y="584" width="10" height="14"/>
+<use href="#lit-window-symbol" x="1424" y="624" width="10" height="14"/>
+<use href="#window-symbol" x="1458" y="624" width="10" height="14"/>
+<use href="#window-symbol" x="1492" y="624" width="10" height="14"/>
+</g>
+</g>
+</g>
+<g id="layer-water">
+<rect id="water" x="0" y="640" width="1600" height="360" fill="url(#water-grad)"/>
+<rect id="water-reflections" x="0" y="660" width="1600" height="300" fill="url(#ripple-pattern)"/>
+<path id="sun-reflection" d="M1180 644 H1300 L1330 940 H1150 Z" fill="#FBE6B0" fill-opacity="0.35"/>
+</g>
+<g id="layer-bridge">
+<g id="bridge-cast-shadow"><path d="M300 712 H1240 L1300 760 H260 Z" fill="#2A2540" fill-opacity="0.18"/></g>
+<rect id="bridge-deck" x="280" y="560" width="1040" height="34" rx="6" fill="#B5895E"/>
+<rect x="280" y="560" width="1040" height="9" rx="4" fill="#D8B488"/>
+<g id="bridge-piers">
+<rect x="334" y="594" width="52" height="130" fill="url(#brick-pattern)"/>
+<rect x="330" y="590" width="60" height="10" fill="#A87B49"/>
+<rect x="534" y="594" width="52" height="130" fill="url(#brick-pattern)"/>
+<rect x="530" y="590" width="60" height="10" fill="#A87B49"/>
+<rect x="734" y="594" width="52" height="130" fill="url(#brick-pattern)"/>
+<rect x="730" y="590" width="60" height="10" fill="#A87B49"/>
+<rect x="934" y="594" width="52" height="130" fill="url(#brick-pattern)"/>
+<rect x="930" y="590" width="60" height="10" fill="#A87B49"/>
+<rect x="1134" y="594" width="52" height="130" fill="url(#brick-pattern)"/>
+<rect x="1130" y="590" width="60" height="10" fill="#A87B49"/>
+</g>
+<g id="bridge-arches">
+<path d="M386 700 Q460.0 596 534 700" fill="none" stroke="#8E6840" stroke-width="14"/>
+<path d="M586 700 Q660.0 596 734 700" fill="none" stroke="#8E6840" stroke-width="14"/>
+<path d="M786 700 Q860.0 596 934 700" fill="none" stroke="#8E6840" stroke-width="14"/>
+<path d="M986 700 Q1060.0 596 1134 700" fill="none" stroke="#8E6840" stroke-width="14"/>
+</g>
+<g id="bridge-trusses">
+<path d="M560 560 L560 470 L1040 470 L1040 560" fill="none" stroke="#7A5A3A" stroke-width="7"/>
+<line x1="560" y1="470" x2="560" y2="560" stroke="#7A5A3A" stroke-width="4"/>
+<line x1="608" y1="470" x2="608" y2="560" stroke="#7A5A3A" stroke-width="4"/>
+<line x1="656" y1="470" x2="656" y2="560" stroke="#7A5A3A" stroke-width="4"/>
+<line x1="704" y1="470" x2="704" y2="560" stroke="#7A5A3A" stroke-width="4"/>
+<line x1="752" y1="470" x2="752" y2="560" stroke="#7A5A3A" stroke-width="4"/>
+<line x1="800" y1="470" x2="800" y2="560" stroke="#7A5A3A" stroke-width="4"/>
+<line x1="848" y1="470" x2="848" y2="560" stroke="#7A5A3A" stroke-width="4"/>
+<line x1="896" y1="470" x2="896" y2="560" stroke="#7A5A3A" stroke-width="4"/>
+<line x1="944" y1="470" x2="944" y2="560" stroke="#7A5A3A" stroke-width="4"/>
+<line x1="992" y1="470" x2="992" y2="560" stroke="#7A5A3A" stroke-width="4"/>
+<line x1="1040" y1="470" x2="1040" y2="560" stroke="#7A5A3A" stroke-width="4"/>
+<line x1="560" y1="470" x2="608" y2="560" stroke="#8B6A45" stroke-width="3"/>
+<line x1="608" y1="560" x2="656" y2="470" stroke="#8B6A45" stroke-width="3"/>
+<line x1="656" y1="470" x2="704" y2="560" stroke="#8B6A45" stroke-width="3"/>
+<line x1="704" y1="560" x2="752" y2="470" stroke="#8B6A45" stroke-width="3"/>
+<line x1="752" y1="470" x2="800" y2="560" stroke="#8B6A45" stroke-width="3"/>
+<line x1="800" y1="560" x2="848" y2="470" stroke="#8B6A45" stroke-width="3"/>
+<line x1="848" y1="470" x2="896" y2="560" stroke="#8B6A45" stroke-width="3"/>
+<line x1="896" y1="560" x2="944" y2="470" stroke="#8B6A45" stroke-width="3"/>
+<line x1="944" y1="470" x2="992" y2="560" stroke="#8B6A45" stroke-width="3"/>
+<line x1="992" y1="560" x2="1040" y2="470" stroke="#8B6A45" stroke-width="3"/>
+</g>
+</g>
+<g id="layer-station">
+<g id="station-cast-shadow"><ellipse cx="240" cy="726" rx="190" ry="20" fill="#2A2540" fill-opacity="0.18"/></g>
+<rect id="station-building" x="70" y="470" width="300" height="250" rx="6" fill="url(#brick-pattern)"/>
+<rect id="station-roof" x="52" y="452" width="336" height="34" rx="8" fill="#B5462F"/>
+<rect x="52" y="452" width="336" height="10" rx="5" fill="#D06A4F"/>
+<g id="station-windows">
+<use href="#window-symbol" x="96" y="510" width="20" height="28"/>
+<use href="#lit-window-symbol" x="140" y="510" width="20" height="28"/>
+<use href="#window-symbol" x="184" y="510" width="20" height="28"/>
+<use href="#lit-window-symbol" x="228" y="510" width="20" height="28"/>
+<use href="#window-symbol" x="272" y="510" width="20" height="28"/>
+<use href="#lit-window-symbol" x="316" y="510" width="20" height="28"/>
+<use href="#window-symbol" x="96" y="570" width="20" height="28"/>
+<use href="#lit-window-symbol" x="140" y="570" width="20" height="28"/>
+<use href="#window-symbol" x="184" y="570" width="20" height="28"/>
+<use href="#lit-window-symbol" x="228" y="570" width="20" height="28"/>
+<use href="#window-symbol" x="272" y="570" width="20" height="28"/>
+<use href="#lit-window-symbol" x="316" y="570" width="20" height="28"/>
+<use href="#window-symbol" x="96" y="630" width="20" height="28"/>
+<use href="#lit-window-symbol" x="140" y="630" width="20" height="28"/>
+<use href="#window-symbol" x="184" y="630" width="20" height="28"/>
+<use href="#lit-window-symbol" x="228" y="630" width="20" height="28"/>
+<use href="#window-symbol" x="272" y="630" width="20" height="28"/>
+<use href="#lit-window-symbol" x="316" y="630" width="20" height="28"/>
+</g>
+<rect id="station-door" x="196" y="620" width="48" height="100" rx="6" fill="#5A3A22"/>
+<g id="clocktower">
+<rect x="300" y="330" width="74" height="170" fill="url(#brick-pattern)"/>
+<rect x="292" y="316" width="90" height="22" rx="4" fill="#B5462F"/>
+<path d="M292 316 L337 270 L382 316 Z" fill="#9E3A26"/>
+<circle id="clock-face" cx="337" cy="384" r="26" fill="#FBF3DC" stroke="#2B2D42" stroke-width="4"/>
+<line x1="337" y1="384" x2="337" y2="366" stroke="#2B2D42" stroke-width="3"/>
+<line x1="337" y1="384" x2="351" y2="390" stroke="#2B2D42" stroke-width="3"/>
+</g>
+<rect id="platform" x="70" y="720" width="470" height="22" rx="4" fill="#9C8463"/>
+<g id="platform-crowd">
+<use href="#person-symbol" x="110" y="688" width="13" height="28"/>
+<use href="#person-symbol" x="158" y="688" width="13" height="28"/>
+<use href="#person-symbol" x="190" y="688" width="13" height="28"/>
+<use href="#person-symbol" x="238" y="688" width="13" height="28"/>
+<use href="#person-symbol" x="270" y="688" width="13" height="28"/>
+<use href="#person-symbol" x="318" y="688" width="13" height="28"/>
+<use href="#person-symbol" x="350" y="688" width="13" height="28"/>
+<use href="#person-symbol" x="398" y="688" width="13" height="28"/>
+<use href="#person-symbol" x="430" y="688" width="13" height="28"/>
+</g>
+<g id="station-signage"><rect x="150" y="486" width="120" height="20" rx="4" fill="#2B2D42"/><rect x="158" y="491" width="104" height="10" rx="2" fill="#F4C542"/></g>
+</g>
+<g id="layer-train">
+<g id="train-cast-shadow"><ellipse cx="900" cy="566" rx="330" ry="14" fill="#2A2540" fill-opacity="0.22"/></g>
+<g id="rails"><rect x="280" y="556" width="1040" height="5" fill="#6B5640"/><rect x="280" y="566" width="1040" height="5" fill="#6B5640"/></g>
+<g id="rail-sleepers">
+<rect x="290" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="320" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="350" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="380" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="410" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="440" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="470" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="500" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="530" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="560" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="590" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="620" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="650" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="680" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="710" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="740" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="770" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="800" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="830" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="860" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="890" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="920" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="950" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="980" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="1010" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="1040" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="1070" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="1100" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="1130" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="1160" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="1190" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="1220" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="1250" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+<rect x="1280" y="553" width="10" height="20" fill="#5A4630" opacity="0.8"/>
+</g>
+<g id="train-engine">
+<rect x="600" y="470" width="250" height="92" rx="16" fill="url(#train-grad)"/>
+<rect x="600" y="470" width="250" height="18" rx="12" fill="#FF8A7A" fill-opacity="0.5"/>
+<rect id="train-cab" x="608" y="436" width="92" height="60" rx="10" fill="#9E1B1B"/>
+<use href="#lit-window-symbol" x="622" y="450" width="30" height="34"/>
+<use href="#lit-window-symbol" x="658" y="450" width="30" height="34"/>
+<rect x="600" y="552" width="250" height="14" rx="6" fill="#F4C542"/>
+<rect id="train-funnel" x="796" y="426" width="40" height="56" rx="6" fill="#2B2D42"/>
+<rect x="790" y="420" width="52" height="14" rx="6" fill="#3C4258"/>
+<circle cx="750" cy="540" r="8" fill="#F4C542"/>
+<use href="#wheel-symbol" x="624" y="540" width="46" height="46"/>
+<use href="#wheel-symbol" x="696" y="540" width="46" height="46"/>
+<use href="#wheel-symbol" x="776" y="540" width="46" height="46"/>
+</g>
+<g id="carriage-1">
+<rect x="862" y="486" width="190" height="70" rx="12" fill="#2A6FDB"/>
+<rect x="862" y="486" width="190" height="16" rx="10" fill="#FFFFFF" fill-opacity="0.18"/>
+<rect x="1012" y="508" width="8" height="48" fill="#00000022"/>
+<use href="#lit-window-symbol" x="880" y="504" width="26" height="30"/>
+<use href="#lit-window-symbol" x="924" y="504" width="26" height="30"/>
+<use href="#lit-window-symbol" x="968" y="504" width="26" height="30"/>
+<use href="#lit-window-symbol" x="1012" y="504" width="26" height="30"/>
+<use href="#wheel-symbol" x="892" y="542" width="34" height="34"/>
+<use href="#wheel-symbol" x="988" y="542" width="34" height="34"/>
+</g>
+<g id="carriage-2">
+<rect x="1066" y="486" width="190" height="70" rx="12" fill="#43AA8B"/>
+<rect x="1066" y="486" width="190" height="16" rx="10" fill="#FFFFFF" fill-opacity="0.18"/>
+<rect x="1216" y="508" width="8" height="48" fill="#00000022"/>
+<use href="#lit-window-symbol" x="1084" y="504" width="26" height="30"/>
+<use href="#lit-window-symbol" x="1128" y="504" width="26" height="30"/>
+<use href="#lit-window-symbol" x="1172" y="504" width="26" height="30"/>
+<use href="#lit-window-symbol" x="1216" y="504" width="26" height="30"/>
+<use href="#wheel-symbol" x="1096" y="542" width="34" height="34"/>
+<use href="#wheel-symbol" x="1192" y="542" width="34" height="34"/>
+</g>
+<g id="carriage-3">
+<rect x="1270" y="486" width="190" height="70" rx="12" fill="#F4A259"/>
+<rect x="1270" y="486" width="190" height="16" rx="10" fill="#FFFFFF" fill-opacity="0.18"/>
+<rect x="1420" y="508" width="8" height="48" fill="#00000022"/>
+<use href="#lit-window-symbol" x="1288" y="504" width="26" height="30"/>
+<use href="#lit-window-symbol" x="1332" y="504" width="26" height="30"/>
+<use href="#lit-window-symbol" x="1376" y="504" width="26" height="30"/>
+<use href="#lit-window-symbol" x="1420" y="504" width="26" height="30"/>
+<use href="#wheel-symbol" x="1300" y="542" width="34" height="34"/>
+<use href="#wheel-symbol" x="1396" y="542" width="34" height="34"/>
+</g>
+<g id="smoke-plumes">
+<use href="#smoke-symbol" x="812" y="400" width="60" height="60" opacity="0.95"/>
+<use href="#smoke-symbol" x="850" y="356" width="84" height="84" opacity="0.85"/>
+<use href="#smoke-symbol" x="900" y="318" width="108" height="108" opacity="0.7"/>
+<use href="#smoke-symbol" x="964" y="286" width="132" height="132" opacity="0.5"/>
+</g>
+</g>
+<g id="layer-foreground">
+<path id="foreground-mound" d="M0 1000 L0 820 Q420 760 860 812 Q1240 858 1600 800 L1600 1000 Z" fill="url(#ground-grad)"/>
+<path d="M0 820 Q420 760 860 812 Q1240 858 1600 800 L1600 832 Q1240 888 860 844 Q420 792 0 852 Z" fill="#7FA05C" fill-opacity="0.6"/>
+<g id="foreground-fence">
+<rect x="20" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="82" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="144" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="206" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="268" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="330" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="392" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="454" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="516" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="578" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="640" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="702" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="764" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="826" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="888" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="950" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="1012" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="1074" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="1136" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="1198" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="1260" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="1322" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="1384" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="1446" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="1508" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="1570" y="868" width="9" height="56" rx="3" fill="#6B4B2E"/>
+<rect x="20" y="884" width="1580" height="8" fill="#5A3F26"/>
+<rect x="20" y="906" width="1580" height="8" fill="#5A3F26"/>
+</g>
+<g id="foreground-trees-shadow">
+<ellipse cx="164" cy="916" rx="78" ry="16" fill="#1E2A18" fill-opacity="0.30"/>
+<ellipse cx="344" cy="916" rx="78" ry="16" fill="#1E2A18" fill-opacity="0.30"/>
+<ellipse cx="1344" cy="916" rx="78" ry="16" fill="#1E2A18" fill-opacity="0.30"/>
+<ellipse cx="1524" cy="916" rx="78" ry="16" fill="#1E2A18" fill-opacity="0.30"/>
+</g>
+<g id="foreground-trees">
+<use href="#tree-symbol" x="70" y="700" width="144" height="216"/>
+<use href="#tree-symbol" x="250" y="655" width="174" height="261"/>
+<use href="#tree-symbol" x="1250" y="682" width="156" height="234"/>
+<use href="#tree-symbol" x="1430" y="637" width="186" height="279"/>
+</g>
+<g id="lampposts">
+<use href="#lamppost-symbol" x="470" y="744" width="34" height="113"/>
+<use href="#lamppost-symbol" x="820" y="744" width="34" height="113"/>
+<use href="#lamppost-symbol" x="1140" y="744" width="34" height="113"/>
+</g>
+<g id="foreground-crates">
+<rect x="560" y="930" width="46" height="40" rx="4" fill="#8A5A33"/><path d="M560 950H606M583 930V970" stroke="#6B4423" stroke-width="3"/>
+<rect x="610" y="944" width="46" height="40" rx="4" fill="#8A5A33"/><path d="M610 964H656M633 944V984" stroke="#6B4423" stroke-width="3"/>
+<rect x="980" y="936" width="46" height="40" rx="4" fill="#8A5A33"/><path d="M980 956H1026M1003 936V976" stroke="#6B4423" stroke-width="3"/>
+</g>
+<g id="tiny-signage"><rect x="690" y="900" width="60" height="34" rx="3" fill="#2B2D42"/><rect x="696" y="906" width="48" height="9" rx="2" fill="#F4C542"/><rect x="696" y="919" width="36" height="7" rx="2" fill="#8D99AE"/><rect x="716" y="934" width="8" height="30" fill="#5A4630"/></g>
+</g>
+<g id="layer-overlay">
+<g id="wires"><path d="M70 360 Q800 300 1410 400" fill="none" stroke="#3A2E3F" stroke-width="1.5" stroke-opacity="0.5"/><path d="M70 392 Q800 336 1410 432" fill="none" stroke="#3A2E3F" stroke-width="1.5" stroke-opacity="0.4"/></g>
+<g id="birds">
+<use href="#bird-symbol" x="360" y="180" width="30" height="12"/>
+<use href="#bird-symbol" x="420" y="150" width="24" height="10"/>
+<use href="#bird-symbol" x="300" y="210" width="21" height="8"/>
+<use href="#bird-symbol" x="1080" y="140" width="33" height="13"/>
+<use href="#bird-symbol" x="1140" y="170" width="24" height="10"/>
+</g>
+<rect id="atmos-haze" x="0" y="420" width="1600" height="240" fill="url(#haze-grad)"/>
+<rect id="tiltshift-top" x="0" y="0" width="1600" height="150" fill="#EAD3A6" fill-opacity="0.18"/>
+<rect id="vignette-rect" x="0" y="0" width="1600" height="1000" fill="url(#vignette)"/>
+</g>
+</svg>

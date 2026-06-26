@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/rich-svg-illustration/visual-critique.schema.json",
+  "title": "Visual critique block",
+  "description": "The hostile-art-director verdict the agent appends into qa.json under the key \"visual_critique\". package_artifact.py REFUSES to package an artifact unless this block is present and passing. A valid render is not enough: this block is the difference between 'technically drawable' and 'actually good'.",
+  "type": "object",
+  "required": ["passes", "overall_score", "scores", "decision"],
+  "additionalProperties": true,
+  "properties": {
+    "passes": {
+      "type": "boolean",
+      "description": "True ONLY when overall_score >= 8.5, no individual score < 7.5, there are no major_issues, and decision is \"E\" (ship). Anything else is false."
+    },
+    "overall_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10,
+      "description": "Holistic 0-10. Passing threshold is 8.5. 'Nice but generic' tops out around 7."
+    },
+    "scores": {
+      "type": "object",
+      "description": "Per-category 0-10 scores. Every category must be >= 7.5 to pass.",
+      "required": [
+        "concept",
+        "composition",
+        "focal_point",
+        "silhouette",
+        "depth",
+        "detail_density",
+        "lighting",
+        "craft",
+        "thumbnail_readability",
+        "skeptic_appeal"
+      ],
+      "additionalProperties": { "type": "number", "minimum": 0, "maximum": 10 },
+      "properties": {
+        "concept": { "type": "number", "description": "Originality of the idea; not generic clip-art." },
+        "composition": { "type": "number", "description": "Cinematic framing, balance, intentional asymmetry." },
+        "focal_point": { "type": "number", "description": "Eye lands where intended; no competing subjects." },
+        "silhouette": { "type": "number", "description": "Reads as black shapes; subject recognizable flattened." },
+        "depth": { "type": "number", "description": "Real perspective/overlap/atmosphere, not flat front elevation." },
+        "detail_density": { "type": "number", "description": "Dense but controlled meaningful detail, concentrated near focus." },
+        "lighting": { "type": "number", "description": "One consistent light, value design, cast shadows." },
+        "craft": { "type": "number", "description": "Local craftsmanship, bespoke assets, clean execution." },
+        "thumbnail_readability": { "type": "number", "description": "Still works at 240px and 96px." },
+        "skeptic_appeal": { "type": "number", "description": "Would this impress a skeptical reviewer, not merely pass validation?" }
+      }
+    },
+    "major_issues": {
+      "type": "array",
+      "description": "Blocking problems. Any entry here forces passes=false.",
+      "items": {
+        "type": "object",
+        "required": ["issue", "repair_instruction"],
+        "properties": {
+          "issue": { "type": "string" },
+          "evidence": { "type": "string" },
+          "repair_instruction": { "type": "string" }
+        }
+      }
+    },
+    "minor_issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "issue": { "type": "string" },
+          "repair_instruction": { "type": "string" }
+        }
+      }
+    },
+    "decision": {
+      "type": "string",
+      "enum": ["A", "B", "C", "D", "E"],
+      "description": "Routing for the next pass. A = recompose from scratch (composition/focal/silhouette/depth below 7). B = keep composition, rebuild assets. C = add meaningful detail. D = fix lighting/value design. E = only polish, then ship."
+    },
+    "best_next_edit": {
+      "type": ["string", "null"],
+      "description": "The single highest-impact concrete edit for the next pass, or null when shipping."
+    },
+    "reviewed_png": {
+      "type": "string",
+      "description": "Which rendered image was judged (prefer review-board.png so the verdict accounts for thumbnail legibility, value, and silhouette)."
+    }
+  }
+}

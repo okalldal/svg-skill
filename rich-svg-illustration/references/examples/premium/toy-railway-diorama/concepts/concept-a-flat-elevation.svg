@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" role="img">
+<title>Concept A flat front elevation</title><desc>rejected flat icon direction</desc>
+<rect width="400" height="250" fill="#FCEFD2"/>
+<rect y="150" width="400" height="100" fill="#6E8B4F"/>
+<g id="buildings" fill="#9AA7BE"><rect x="30" y="70" width="50" height="90"/><rect x="90" y="50" width="50" height="110"/><rect x="300" y="60" width="50" height="100"/></g>
+<rect x="150" y="120" width="120" height="40" rx="8" fill="#C62828"/>
+<circle cx="175" cy="162" r="10" fill="#2B2D42"/><circle cx="245" cy="162" r="10" fill="#2B2D42"/>
+</svg>

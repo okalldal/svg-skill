@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" role="img">
+<title>Concept B cinematic diorama</title><desc>chosen golden-hour diorama with depth</desc>
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9B978"/><stop offset="1" stop-color="#FCEFD2"/></linearGradient></defs>
+<rect width="400" height="160" fill="url(#s)"/><circle cx="310" cy="55" r="34" fill="#FFF0C8"/>
+<path d="M0 120 Q120 90 240 115 Q320 130 400 110 L400 165 L0 165Z" fill="#C2B49C"/>
+<g fill="#9AA7BE" opacity="0.9"><rect x="40" y="80" width="26" height="80"/><rect x="74" y="64" width="26" height="96"/><rect x="300" y="72" width="26" height="88"/></g>
+<rect y="165" width="400" height="85" fill="#9FB6C0"/>
+<path d="M70 150 Q120 110 170 150" stroke="#8E6840" stroke-width="6" fill="none"/><path d="M170 150 Q220 110 270 150" stroke="#8E6840" stroke-width="6" fill="none"/>
+<rect x="70" y="148" width="240" height="8" fill="#B5895E"/>
+<rect x="150" y="120" width="120" height="30" rx="10" fill="#C62828"/><rect x="150" y="108" width="36" height="22" rx="6" fill="#9E1B1B"/>
+<circle cx="175" cy="152" r="8" fill="#2B2D42"/><circle cx="245" cy="152" r="8" fill="#2B2D42"/>
+<path d="M0 250 L0 210 Q200 195 400 205 L400 250Z" fill="#48602F"/>
+</svg>

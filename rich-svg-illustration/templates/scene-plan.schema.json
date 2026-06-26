@@ -32,13 +32,65 @@
       "required": ["focal_point", "depth_layers"],
       "properties": {
         "focal_point": { "type": "string" },
-        "camera": { "type": "string" },
+        "camera": { "type": "string", "description": "e.g. 'three-quarter aerial', 'low hero angle', 'front elevation' (the last only when the brief truly wants flat)." },
         "depth_layers": {
           "type": "array",
           "items": { "type": "string" },
           "minItems": 2,
-          "description": "Back-to-front layer names, e.g. [\"sky\",\"skyline\",\"water\",\"foreground\"]"
+          "description": "Back-to-front layer names, e.g. [\"sky\",\"hills\",\"city\",\"water\",\"bridge\",\"train\",\"foreground\"]. Premium hero images want 5+."
+        },
+        "horizon_line": { "type": "number", "description": "y of the horizon in viewBox units." },
+        "vanishing_points": {
+          "type": "array",
+          "items": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+          "description": "[[x,y], ...] for perspective construction, e.g. [[-400,620],[2100,620]]."
+        },
+        "value_plan": { "type": "string", "description": "How light/dark masses are arranged, e.g. 'dark foreground, light sky, saturated focal train'." },
+        "silhouette_test": { "type": "string", "description": "What must still read as black shapes, e.g. 'train and station readable as silhouettes'." },
+        "thumbnail_plan": { "type": "string", "description": "How the composition survives at 96-240px, e.g. 'main train occupies 35% of width'." }
+      }
+    },
+    "style": {
+      "type": "object",
+      "description": "Style-pack-driven look. See references/styles/*.md.",
+      "properties": {
+        "pack": { "type": "string", "description": "Which style pack guides this image, e.g. 'cinematic-miniature-diorama'." },
+        "genre": { "type": "string" },
+        "shape_language": { "type": "string", "description": "e.g. 'rounded toy-like forms with crisp technical details'." },
+        "line_policy": { "type": "string", "description": "e.g. 'no heavy outlines except the focal object'." },
+        "texture_policy": { "type": "string", "description": "e.g. 'procedural patterns only, concentrated near the focal point'." },
+        "lighting": {
+          "type": "object",
+          "properties": {
+            "direction": { "type": "string", "description": "e.g. 'upper left'." },
+            "shadow_color": { "type": "string" },
+            "highlight_color": { "type": "string" }
+          }
         }
+      }
+    },
+    "detail_budget": {
+      "type": "object",
+      "description": "Where detail concentrates. Rich near the focus, restrained in the distance.",
+      "properties": {
+        "focal_objects": { "type": "string", "enum": ["low", "medium", "high"] },
+        "midground": { "type": "string", "enum": ["low", "medium", "high"] },
+        "background": { "type": "string", "enum": ["low", "medium", "high"] },
+        "minimum_story_details": { "type": "number", "description": "Tiny narrative details to include near the focal point." }
+      }
+    },
+    "asset_library": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Reusable <symbol>/<pattern> ids to define once and <use> with variation, e.g. ['window-symbol','tree-symbol','tiny-person-symbol','brick-pattern']."
+    },
+    "review_gates": {
+      "type": "object",
+      "description": "Thresholds the critique and checkers hold this image to.",
+      "properties": {
+        "thumbnail_px": { "type": "array", "items": { "type": "number" }, "description": "Sizes to check legibility at, e.g. [96, 240]." },
+        "minimum_visual_score": { "type": "number", "description": "Passing overall_score, default 8.5." },
+        "must_recompose_below": { "type": "number", "description": "If composition/focal/silhouette/depth scores under this, recompose instead of repair." }
       }
     },
     "palette": {

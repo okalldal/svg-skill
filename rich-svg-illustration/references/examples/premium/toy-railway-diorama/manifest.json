@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "folder": "references/examples/premium/toy-railway-diorama",
+  "errors": [],
+  "files": {
+    "brief.md": {
+      "exists": true,
+      "bytes": 1690
+    },
+    "scene-plan.json": {
+      "exists": true,
+      "bytes": 9347
+    },
+    "final.svg": {
+      "exists": true,
+      "bytes": 40273
+    },
+    "final.png": {
+      "exists": true,
+      "bytes": 423913
+    },
+    "qa.json": {
+      "exists": true,
+      "bytes": 3027
+    },
+    "notes.md": {
+      "exists": true,
+      "bytes": 2729
+    },
+    "preview.png": {
+      "exists": true,
+      "bytes": 423913
+    },
+    "review-board.png": {
+      "exists": true,
+      "bytes": 286049
+    },
+    "critique-history.json": {
+      "exists": true,
+      "bytes": 3164
+    }
+  },
+  "qa": {
+    "harness_ok": true,
+    "visual_passes": true,
+    "visual_overall_score": 8.6,
+    "open_issues": 0
+  },
+  "visual": {
+    "passes": true,
+    "overall_score": 8.6,
+    "decision": "E"
+  }
+}

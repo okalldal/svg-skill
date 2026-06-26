@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" role="img">
+<title>Concept C top-down map</title><desc>aerial route-map direction</desc>
+<rect width="400" height="250" fill="#EEF1E6"/>
+<path d="M20 200 Q150 60 380 120" fill="none" stroke="#8D99AE" stroke-width="14"/>
+<path d="M20 200 Q150 60 380 120" fill="none" stroke="#2B2D42" stroke-width="2" stroke-dasharray="6 8"/>
+<g fill="#9AA7BE"><rect x="60" y="150" width="40" height="40"/><rect x="200" y="80" width="40" height="40"/><rect x="300" y="120" width="40" height="40"/></g>
+<rect x="150" y="118" width="44" height="20" rx="6" fill="#C62828" transform="rotate(-20 172 128)"/>
+</svg>

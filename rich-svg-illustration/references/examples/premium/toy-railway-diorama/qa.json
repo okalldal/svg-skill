@@ -1,0 +1,117 @@
+{
+  "svg": "references/examples/premium/toy-railway-diorama/final.svg",
+  "steps": {
+    "validate": {
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "info": [
+        "All 34 planned object IDs are present in the SVG.",
+        "593 elements, 95 unique IDs, 54 named groups."
+      ],
+      "stats": {
+        "elements": 593,
+        "unique_ids": 95,
+        "named_groups": 54,
+        "has_title": true,
+        "has_desc": true
+      }
+    },
+    "render": {
+      "ok": true,
+      "output": "references/examples/premium/toy-railway-diorama/preview.png",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 423913
+    },
+    "inspect": {
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "info": [
+        "1600x1000px, background~(188, 152, 108), coverage 92.1%, 107 colors, contrast 229/255."
+      ],
+      "metrics": {
+        "width": 1600,
+        "height": 1000,
+        "background_rgba": [
+          188,
+          152,
+          108,
+          255
+        ],
+        "coverage": 0.9209,
+        "color_count": 107,
+        "contrast": 228.5,
+        "edge_density": {
+          "top": 0.639,
+          "bottom": 1.0,
+          "left": 0.859,
+          "right": 0.859
+        }
+      }
+    },
+    "richness": {
+      "richness_ok": true,
+      "issues": [],
+      "notes": [],
+      "metrics": {
+        "elements": 593,
+        "unique_ids": 95,
+        "named_groups": 54,
+        "layer_like_groups": 10,
+        "symbols": 9,
+        "uses": 278,
+        "patterns": 2,
+        "gradients": 9,
+        "masks": 0,
+        "clip_paths": 0,
+        "filters": 0,
+        "measurable_shapes": 162,
+        "large_shapes": 7,
+        "medium_shapes": 24,
+        "small_shapes": 131,
+        "planned_objects": 34,
+        "planned_realized": 34,
+        "planned_realized_frac": 1.0,
+        "value_range": 215.0,
+        "centre_edge_density": 0.3131,
+        "overall_edge_density": 0.1667,
+        "detail_concentration": 1.88
+      }
+    }
+  },
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "visual_critique": {
+    "passes": true,
+    "overall_score": 8.6,
+    "scores": {
+      "concept": 8.5,
+      "composition": 8.5,
+      "focal_point": 9.0,
+      "silhouette": 8.0,
+      "depth": 8.5,
+      "detail_density": 9.0,
+      "lighting": 8.0,
+      "craft": 8.5,
+      "thumbnail_readability": 8.5,
+      "skeptic_appeal": 8.0
+    },
+    "major_issues": [],
+    "minor_issues": [
+      {
+        "issue": "The truss lattice slightly tangles with the right skyline where they overlap.",
+        "repair_instruction": "Nudge bridge-trusses 20px down or lighten the far buildings behind it for cleaner separation."
+      },
+      {
+        "issue": "Value recession is good but the foreground could read a touch darker for a stronger frame.",
+        "repair_instruction": "Deepen the bottom stop of #ground-grad by ~8% if a heavier vignette is wanted."
+      }
+    ],
+    "decision": "E",
+    "best_next_edit": null,
+    "reviewed_png": "review-board.png"
+  }
+}

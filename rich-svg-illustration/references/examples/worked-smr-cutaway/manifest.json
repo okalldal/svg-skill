@@ -37,7 +37,14 @@
     }
   },
   "qa": {
-    "passes": true,
-    "open_issues": 0
+    "harness_ok": true,
+    "visual_passes": null,
+    "visual_overall_score": null,
+    "open_issues": null
+  },
+  "visual": {
+    "passes": null,
+    "overall_score": null,
+    "decision": null
   }
 }
