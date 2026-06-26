@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "folder": "references/examples/worked-toy-railway",
+  "errors": [],
+  "files": {
+    "brief.md": {
+      "exists": true,
+      "bytes": 1033
+    },
+    "scene-plan.json": {
+      "exists": true,
+      "bytes": 2365
+    },
+    "final.svg": {
+      "exists": true,
+      "bytes": 4950
+    },
+    "final.png": {
+      "exists": true,
+      "bytes": 92163
+    },
+    "qa.json": {
+      "exists": true,
+      "bytes": 1410
+    },
+    "notes.md": {
+      "exists": true,
+      "bytes": 1535
+    },
+    "draft.svg": {
+      "exists": true,
+      "bytes": 6407
+    },
+    "preview.png": {
+      "exists": true,
+      "bytes": 139202
+    }
+  },
+  "qa": {
+    "passes": true,
+    "open_issues": 0
+  }
+}

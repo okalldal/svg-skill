@@ -1,0 +1,4 @@
+# Python dependencies for the rich-svg-illustration harness.
+# validate_svg.py uses only the standard library (no install needed).
+# inspect_png.py and make_contact_sheet.py need Pillow.
+Pillow>=10.0.0

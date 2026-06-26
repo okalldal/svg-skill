@@ -1,0 +1,47 @@
+{
+  "description": "Regression cases for the rich-svg-illustration skill. Each case is a prompt plus checkable expectations. Run the skill on `query`, point grade_artifact.py at the produced artifacts/<slug> folder, and it scores the structural/objective expectations. Taste is judged separately by the visual critique step.",
+  "cases": [
+    {
+      "name": "complex_toy_city",
+      "slug": "toy-city",
+      "query": "Create a rich SVG hero illustration of a toy railway city with several landmarks, moving-train energy, bright miniature style, and no external assets.",
+      "expect": {
+        "required_files": ["brief.md", "scene-plan.json", "final.svg", "final.png", "qa.json", "notes.md"],
+        "plan_min_objects": 4,
+        "validate_ok": true,
+        "has_title_desc": true,
+        "render_not_blank": true,
+        "min_named_groups": 4,
+        "plan_ids_present": true
+      }
+    },
+    {
+      "name": "technical_cutaway",
+      "slug": "smr-cutaway",
+      "query": "Create an SVG cutaway illustration of a small modular nuclear reactor for a blog post. Make it accurate-looking but stylized, with clear internal layers.",
+      "expect": {
+        "required_files": ["brief.md", "scene-plan.json", "final.svg", "final.png", "qa.json", "notes.md"],
+        "plan_min_objects": 4,
+        "validate_ok": true,
+        "has_title_desc": true,
+        "render_not_blank": true,
+        "min_named_groups": 4,
+        "plan_ids_present": true
+      }
+    },
+    {
+      "name": "dense_botanical_poster",
+      "slug": "alpine-botanical",
+      "query": "Create a museum-style SVG botanical poster of a fictional alpine flower with roots, leaves, pollinators, annotations, and a decorative border.",
+      "expect": {
+        "required_files": ["brief.md", "scene-plan.json", "final.svg", "final.png", "qa.json", "notes.md"],
+        "plan_min_objects": 5,
+        "validate_ok": true,
+        "has_title_desc": true,
+        "render_not_blank": true,
+        "min_named_groups": 5,
+        "plan_ids_present": true
+      }
+    }
+  ]
+}
