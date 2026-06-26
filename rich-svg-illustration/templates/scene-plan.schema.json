@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/rich-svg-illustration/scene-plan.schema.json",
+  "title": "Scene Plan",
+  "description": "Structured plan the agent writes BEFORE generating any SVG. It is the contract the validator and critique steps check against.",
+  "type": "object",
+  "required": ["canvas", "intent", "composition", "palette", "objects", "acceptance_criteria"],
+  "additionalProperties": true,
+  "properties": {
+    "canvas": {
+      "type": "object",
+      "required": ["width", "height", "viewBox"],
+      "properties": {
+        "width": { "type": "number", "exclusiveMinimum": 0 },
+        "height": { "type": "number", "exclusiveMinimum": 0 },
+        "viewBox": { "type": "string", "description": "e.g. \"0 0 1600 1200\"" },
+        "aspect": { "type": "string", "description": "e.g. \"4:3\"" }
+      }
+    },
+    "intent": {
+      "type": "object",
+      "required": ["subject"],
+      "properties": {
+        "subject": { "type": "string" },
+        "mood": { "type": "string" },
+        "audience": { "type": "string" },
+        "style": { "type": "string", "description": "e.g. flat, isometric, line-art, painterly-vector" }
+      }
+    },
+    "composition": {
+      "type": "object",
+      "required": ["focal_point", "depth_layers"],
+      "properties": {
+        "focal_point": { "type": "string" },
+        "camera": { "type": "string" },
+        "depth_layers": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 2,
+          "description": "Back-to-front layer names, e.g. [\"sky\",\"skyline\",\"water\",\"foreground\"]"
+        }
+      }
+    },
+    "palette": {
+      "type": "object",
+      "description": "Named swatches as hex strings. Keep accents few.",
+      "additionalProperties": {
+        "type": "array",
+        "items": { "type": "string", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$" }
+      }
+    },
+    "objects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "layer", "visual_goal"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_-]*$",
+            "description": "Must match the id of a group/element in the SVG."
+          },
+          "layer": { "type": "string", "description": "One of composition.depth_layers (or foreground/midground/background)." },
+          "bbox": {
+            "type": "array",
+            "items": { "type": "number" },
+            "minItems": 4,
+            "maxItems": 4,
+            "description": "[x, y, width, height] approximate placement in viewBox units."
+          },
+          "visual_goal": { "type": "string" },
+          "svg_strategy": { "type": "string", "description": "Which primitives/defs realize this object." }
+        }
+      }
+    },
+    "acceptance_criteria": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1,
+      "description": "Concrete, checkable success conditions derived from the brief."
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "canvas": { "width": 1600, "height": 1200, "viewBox": "0 0 1600 1200", "aspect": "4:3" },
+  "intent": {
+    "subject": "toy railway version of a small city",
+    "mood": "bright, crisp, miniature, playful",
+    "audience": "technical blog hero image",
+    "style": "flat vector with soft single-direction shading"
+  },
+  "composition": {
+    "focal_point": "central red toy train crossing a bridge",
+    "camera": "front elevation, slight toy-diorama feel",
+    "depth_layers": ["sky", "skyline", "water", "bridge", "train", "foreground-props"]
+  },
+  "palette": {
+    "background": ["#DDEEFF", "#F7FAFF"],
+    "primary": ["#D62828", "#2A6FDB", "#F9C74F"],
+    "accent": ["#43AA8B", "#9B5DE5"],
+    "neutral": ["#2B2D42", "#8D99AE"]
+  },
+  "objects": [
+    { "id": "sky", "layer": "sky", "bbox": [0, 0, 1600, 760],
+      "visual_goal": "soft gradient sky giving a bright miniature mood",
+      "svg_strategy": "full-bleed rect filled with a vertical linearGradient" },
+    { "id": "city-skyline", "layer": "skyline", "bbox": [0, 380, 1600, 420],
+      "visual_goal": "simple recognizable skyline of blue towers",
+      "svg_strategy": "stacked rects, <use> of a window symbol, lower contrast for depth" },
+    { "id": "water", "layer": "water", "bbox": [0, 820, 1600, 220],
+      "visual_goal": "calm water with subtle reflections",
+      "svg_strategy": "rect + clipPath holding low-opacity reflection strokes" },
+    { "id": "bridge", "layer": "bridge", "bbox": [380, 760, 840, 180],
+      "visual_goal": "arched bridge carrying the train, clear silhouette",
+      "svg_strategy": "path arches + rect deck, warm neutral fill" },
+    { "id": "red-toy-train", "layer": "train", "bbox": [520, 680, 410, 130],
+      "visual_goal": "instantly readable toy train with 4 carriages, the focal point",
+      "svg_strategy": "rounded-rect bodies, circle wheels, highlights, <use> windows" }
+  ],
+  "acceptance_criteria": [
+    "standalone valid SVG with no external assets",
+    "recognizable toy railway scene",
+    "train is the obvious focal point with the strongest contrast/saturation",
+    "clear sky / skyline / water / foreground separation",
+    "renders cleanly and stays recognizable at 240px and at 1600px wide"
+  ]
+}

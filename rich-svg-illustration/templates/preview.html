@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SVG preview — multi-size readability check</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 14px/1.4 system-ui, sans-serif; margin: 0; background: #20232a; color: #e6e8ec; }
+    header { padding: 14px 20px; border-bottom: 1px solid #353a44; }
+    header code { background: #2b2f38; padding: 2px 6px; border-radius: 4px; }
+    main { display: flex; flex-wrap: wrap; gap: 28px; padding: 24px; align-items: flex-start; }
+    figure { margin: 0; background: #fff; border-radius: 8px; padding: 10px; box-shadow: 0 6px 20px rgba(0,0,0,.35); }
+    figure.dark { background: #111; }
+    figcaption { color: #9aa0ad; text-align: center; margin-top: 6px; }
+    .checker { background-image:
+      linear-gradient(45deg,#ddd 25%,transparent 25%),
+      linear-gradient(-45deg,#ddd 25%,transparent 25%),
+      linear-gradient(45deg,transparent 75%,#ddd 75%),
+      linear-gradient(-45deg,transparent 75%,#ddd 75%);
+      background-size: 16px 16px; background-position: 0 0,0 8px,8px -8px,-8px 0; }
+    object, img { display: block; }
+    .s48  object, .s48  img { width: 48px;  height: auto; }
+    .s96  object, .s96  img { width: 96px;  height: auto; }
+    .s240 object, .s240 img { width: 240px; height: auto; }
+    .full object, .full img { width: 520px; height: auto; }
+  </style>
+</head>
+<body>
+  <header>
+    Open with <code>?src=final.svg</code> (or edit the <code>data</code> attribute below).
+    The same artwork is shown at icon, thumbnail, card, and full size so you can
+    judge silhouette readability and detail at every scale.
+  </header>
+  <main id="grid"></main>
+  <script>
+    const src = new URLSearchParams(location.search).get("src") || "final.svg";
+    const sizes = [
+      ["s48", "48px (favicon)"],
+      ["s96", "96px (icon)"],
+      ["s240", "240px (thumbnail)"],
+      ["full", "520px (card)"],
+    ];
+    const grid = document.getElementById("grid");
+    for (const [cls, caption] of sizes) {
+      const fig = document.createElement("figure");
+      fig.className = cls + " checker";
+      const obj = document.createElement("object");
+      obj.type = "image/svg+xml";
+      obj.data = src;
+      const cap = document.createElement("figcaption");
+      cap.textContent = caption;
+      fig.append(obj, cap);
+      grid.append(fig);
+    }
+  </script>
+</body>
+</html>

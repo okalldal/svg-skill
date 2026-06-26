@@ -1,0 +1,59 @@
+{
+  "svg": "references/examples/worked-toy-railway/final.svg",
+  "steps": {
+    "validate": {
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "info": [
+        "All 7 planned object IDs are present in the SVG.",
+        "93 elements, 21 unique IDs, 9 named groups."
+      ],
+      "stats": {
+        "elements": 93,
+        "unique_ids": 21,
+        "named_groups": 9,
+        "has_title": true,
+        "has_desc": true
+      }
+    },
+    "render": {
+      "ok": true,
+      "output": "references/examples/worked-toy-railway/preview.png",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 139202
+    },
+    "inspect": {
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "info": [
+        "Content is heavy on the bottom edge(s) while the opposite edge is empty -- visually confirm nothing important is cut off.",
+        "1600x1200px, background~(191, 224, 255), coverage 83.0%, 108 colors, contrast 216/255."
+      ],
+      "metrics": {
+        "width": 1600,
+        "height": 1200,
+        "background_rgba": [
+          191,
+          224,
+          255,
+          255
+        ],
+        "coverage": 0.8298,
+        "color_count": 108,
+        "contrast": 215.6,
+        "edge_density": {
+          "top": 0.0,
+          "bottom": 1.0,
+          "left": 0.812,
+          "right": 0.812
+        }
+      }
+    }
+  },
+  "ok": true,
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "rich-svg-illustration-harness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic harness for the rich-svg-illustration skill: render, optimize, and inspect SVG artwork.",
+  "scripts": {
+    "render": "node scripts/render_svg.mjs",
+    "optimize": "node scripts/optimize_svg.mjs"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "svgo": "^3.3.2"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "folder": "references/examples/worked-smr-cutaway",
+  "errors": [],
+  "files": {
+    "brief.md": {
+      "exists": true,
+      "bytes": 1519
+    },
+    "scene-plan.json": {
+      "exists": true,
+      "bytes": 3342
+    },
+    "final.svg": {
+      "exists": true,
+      "bytes": 5980
+    },
+    "final.png": {
+      "exists": true,
+      "bytes": 191025
+    },
+    "qa.json": {
+      "exists": true,
+      "bytes": 1273
+    },
+    "notes.md": {
+      "exists": true,
+      "bytes": 2524
+    },
+    "draft.svg": {
+      "exists": true,
+      "bytes": 7867
+    },
+    "preview.png": {
+      "exists": true,
+      "bytes": 259837
+    }
+  },
+  "qa": {
+    "passes": true,
+    "open_issues": 0
+  }
+}

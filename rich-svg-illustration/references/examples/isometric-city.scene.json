@@ -1,0 +1,44 @@
+{
+  "canvas": { "width": 1600, "height": 1200, "viewBox": "0 0 1600 1200", "aspect": "4:3" },
+  "intent": {
+    "subject": "small isometric tech-startup city block",
+    "mood": "clean, modern, optimistic",
+    "audience": "SaaS landing-page illustration",
+    "style": "isometric flat with two-tone face shading"
+  },
+  "composition": {
+    "focal_point": "tallest glass office building at the block's center",
+    "camera": "true isometric, three-quarter top-down",
+    "depth_layers": ["ground-plane", "back-buildings", "center-tower", "street", "props"]
+  },
+  "palette": {
+    "ground": ["#EAF0F6", "#D7E1EC"],
+    "primary": ["#3A7FEB", "#23304A", "#F4B740"],
+    "accent": ["#36C5A0", "#FF6B6B"],
+    "neutral": ["#9AA7B8", "#5C6B82"]
+  },
+  "objects": [
+    { "id": "ground-plane", "layer": "ground-plane", "bbox": [120, 300, 1360, 800],
+      "visual_goal": "isometric ground diamond anchoring the scene",
+      "svg_strategy": "polygon rhombus with a subtle gradient and grid pattern" },
+    { "id": "center-tower", "layer": "center-tower", "bbox": [640, 240, 320, 560],
+      "visual_goal": "focal glass tower, tallest and highest-contrast",
+      "svg_strategy": "three polygon faces (top/left/right) with two-tone shading, <use> window grid" },
+    { "id": "back-buildings", "layer": "back-buildings", "bbox": [300, 280, 1000, 420],
+      "visual_goal": "supporting low-rise blocks, lower contrast for depth",
+      "svg_strategy": "grouped isometric box symbols reused with transforms" },
+    { "id": "street", "layer": "street", "bbox": [200, 640, 1200, 360],
+      "visual_goal": "connecting road and plaza tying the block together",
+      "svg_strategy": "polygon ribbons with dashed center line" },
+    { "id": "street-props", "layer": "props", "bbox": [260, 600, 1080, 380],
+      "visual_goal": "trees, lamps, a car for life and scale",
+      "svg_strategy": "small reusable <symbol>s placed with <use>, accent colors" }
+  ],
+  "acceptance_criteria": [
+    "consistent isometric projection across all boxes",
+    "center tower is unmistakably the focal point",
+    "depth conveyed by contrast falloff toward the back",
+    "no external assets; reuses symbols rather than copy-pasting",
+    "reads clearly at 240px wide"
+  ]
+}

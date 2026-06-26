@@ -1,0 +1,36 @@
+{
+  "canvas": { "width": 1600, "height": 1200, "viewBox": "0 0 1600 1200", "aspect": "4:3" },
+  "intent": {
+    "subject": "toy railway version of a small city at golden hour",
+    "mood": "bright, crisp, miniature, playful",
+    "audience": "technical blog hero image",
+    "style": "flat vector with soft single-direction shading"
+  },
+  "composition": {
+    "focal_point": "central red toy train on the bridge",
+    "camera": "front elevation, toy-diorama feel",
+    "depth_layers": ["sky", "sun", "skyline", "water", "bridge", "train", "foreground"]
+  },
+  "palette": {
+    "background": ["#FFE9C7", "#BFE0FF"],
+    "primary": ["#D62828", "#2A6FDB", "#F9C74F"],
+    "accent": ["#43AA8B"],
+    "neutral": ["#2B2D42", "#8D99AE"]
+  },
+  "objects": [
+    { "id": "sky", "layer": "sky", "bbox": [0, 0, 1600, 820], "visual_goal": "warm golden-hour gradient sky", "svg_strategy": "full-bleed rect with vertical linearGradient" },
+    { "id": "sun", "layer": "sun", "bbox": [1140, 150, 240, 240], "visual_goal": "soft sun glow upper-right, light source", "svg_strategy": "radialGradient circle + halo" },
+    { "id": "city-skyline", "layer": "skyline", "bbox": [0, 360, 1600, 460], "visual_goal": "recognizable blue skyline, lower contrast for depth", "svg_strategy": "stacked rects + reused window symbol" },
+    { "id": "water", "layer": "water", "bbox": [0, 880, 1600, 320], "visual_goal": "calm water with soft reflections", "svg_strategy": "rect + clipPath reflection strokes" },
+    { "id": "bridge", "layer": "bridge", "bbox": [360, 820, 880, 200], "visual_goal": "arched bridge carrying the train", "svg_strategy": "arch paths + deck rect, warm neutral" },
+    { "id": "red-toy-train", "layer": "train", "bbox": [520, 690, 470, 150], "visual_goal": "focal toy train, strongest contrast and saturation", "svg_strategy": "rounded-rect bodies, circle wheels, reused windows, highlight + smoke" },
+    { "id": "foreground-grass", "layer": "foreground", "bbox": [0, 1040, 1600, 160], "visual_goal": "green foreground band grounding the scene", "svg_strategy": "rect with subtle top highlight" }
+  ],
+  "acceptance_criteria": [
+    "standalone valid SVG with no external assets",
+    "recognizable toy railway scene",
+    "train is the obvious focal point",
+    "clear sky / skyline / water / foreground separation",
+    "recognizable at 240px and 1600px wide"
+  ]
+}

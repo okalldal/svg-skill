@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1200" width="1400" height="1200"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Cutaway cross-section of a small modular reactor</title>
+  <desc id="desc">A stylized technical cutaway of an integral pressurized-water small
+    modular reactor: a glowing fuel core at the base of a reactor pressure vessel,
+    helical steam-generator coils and a pressurizer above it, control-rod drives
+    entering the top, coolant-flow arrows, all inside a steel containment capsule,
+    with labelled components.</desc>
+
+  <defs>
+    <linearGradient id="steel-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6E7E90"/>
+      <stop offset="0.5" stop-color="#8A9AAC"/>
+      <stop offset="1" stop-color="#566373"/>
+    </linearGradient>
+    <linearGradient id="vessel-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5B6B7E"/>
+      <stop offset="0.5" stop-color="#7C8FA3"/>
+      <stop offset="1" stop-color="#46535F"/>
+    </linearGradient>
+    <radialGradient id="core-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE3A6"/>
+      <stop offset="0.45" stop-color="#F2A93B" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#E2563B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="12" height="12" fill="none"/>
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#3C4654" stroke-width="2" stroke-opacity="0.35"/>
+    </pattern>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 H0 V40" fill="none" stroke="#D9E2EC" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- BACKGROUND -->
+  <g id="background">
+    <rect x="0" y="0" width="1400" height="1200" fill="#EEF2F6"/>
+    <rect x="0" y="0" width="1400" height="1200" fill="url(#grid)"/>
+  </g>
+
+  <!-- CONTAINMENT VESSEL (cutaway: hatched wall + open cavity) -->
+  <g id="containment-vessel">
+    <rect x="360" y="170" width="360" height="880" rx="180" fill="url(#steel-grad)"/>
+    <rect x="360" y="170" width="360" height="880" rx="180" fill="url(#hatch)"/>
+    <rect x="360" y="170" width="360" height="880" rx="180" fill="none" stroke="#3C4654" stroke-width="3"/>
+    <rect x="386" y="196" width="308" height="828" rx="154" fill="#E6EDF4" stroke="#9DB0C2" stroke-width="2"/>
+  </g>
+
+  <!-- PRESSURE VESSEL -->
+  <g id="pressure-vessel">
+    <rect x="414" y="250" width="252" height="720" rx="126" fill="url(#vessel-grad)"/>
+    <rect x="432" y="268" width="216" height="684" rx="108" fill="#DCE6EF" stroke="#8EA2B6" stroke-width="2"/>
+  </g>
+
+  <!-- PRESSURIZER (top dome with water line) -->
+  <g id="pressurizer">
+    <path d="M470 360 a70 70 0 0 1 140 0 v18 a70 18 0 0 1 -140 0 Z" fill="#AEBCC9" stroke="#6E7E90" stroke-width="2"/>
+    <path d="M472 344 q35 14 68 0 q35 -14 68 0 v34 a70 18 0 0 1 -136 0 Z" fill="#6FB0E0" opacity="0.8"/>
+    <g fill="#F4F8FC">
+      <circle cx="506" cy="330" r="4"/><circle cx="540" cy="322" r="5"/><circle cx="574" cy="330" r="4"/>
+    </g>
+  </g>
+
+  <!-- STEAM GENERATOR (two coil columns flanking the riser) -->
+  <g id="steam-generator" stroke="#2C8377" stroke-width="2">
+    <g fill="#3FB6A8">
+      <ellipse cx="474" cy="470" rx="30" ry="11"/><ellipse cx="474" cy="496" rx="30" ry="11"/>
+      <ellipse cx="474" cy="522" rx="30" ry="11"/><ellipse cx="474" cy="548" rx="30" ry="11"/>
+      <ellipse cx="474" cy="574" rx="30" ry="11"/><ellipse cx="474" cy="600" rx="30" ry="11"/>
+      <ellipse cx="474" cy="626" rx="30" ry="11"/><ellipse cx="474" cy="652" rx="30" ry="11"/>
+      <ellipse cx="606" cy="470" rx="30" ry="11"/><ellipse cx="606" cy="496" rx="30" ry="11"/>
+      <ellipse cx="606" cy="522" rx="30" ry="11"/><ellipse cx="606" cy="548" rx="30" ry="11"/>
+      <ellipse cx="606" cy="574" rx="30" ry="11"/><ellipse cx="606" cy="600" rx="30" ry="11"/>
+      <ellipse cx="606" cy="626" rx="30" ry="11"/><ellipse cx="606" cy="652" rx="30" ry="11"/>
+    </g>
+  </g>
+
+  <!-- REACTOR CORE (focal: warm glow + fuel rods) -->
+  <g id="reactor-core">
+    <circle cx="540" cy="858" r="140" fill="url(#core-glow)"/>
+    <rect x="476" y="788" width="128" height="150" rx="8" fill="#B5462F"/>
+    <g fill="#F2A93B">
+      <rect x="484" y="796" width="11" height="134" rx="3"/>
+      <rect x="506" y="796" width="11" height="134" rx="3"/>
+      <rect x="528" y="796" width="11" height="134" rx="3"/>
+      <rect x="550" y="796" width="11" height="134" rx="3"/>
+      <rect x="572" y="796" width="11" height="134" rx="3"/>
+    </g>
+    <g fill="#E2563B">
+      <rect x="495" y="796" width="11" height="134" rx="3"/>
+      <rect x="517" y="796" width="11" height="134" rx="3"/>
+      <rect x="539" y="796" width="11" height="134" rx="3"/>
+      <rect x="561" y="796" width="11" height="134" rx="3"/>
+      <rect x="583" y="796" width="11" height="134" rx="3"/>
+    </g>
+  </g>
+
+  <!-- CONTROL ROD DRIVES (housings on top, rods to the core) -->
+  <g id="control-rods">
+    <g fill="#46535F">
+      <rect x="506" y="120" width="14" height="60" rx="3"/>
+      <rect x="533" y="112" width="14" height="68" rx="3"/>
+      <rect x="560" y="120" width="14" height="60" rx="3"/>
+    </g>
+    <g stroke="#39424E" stroke-width="6" stroke-linecap="round">
+      <line x1="513" y1="180" x2="513" y2="560"/>
+      <line x1="540" y1="180" x2="540" y2="560"/>
+      <line x1="567" y1="180" x2="567" y2="560"/>
+    </g>
+  </g>
+
+  <!-- COOLANT FLOW (drawn last so arrows stay visible in the water) -->
+  <g id="coolant-flow">
+    <!-- hot up the central riser -->
+    <g fill="#E2563B">
+      <path d="M540 760 l-13 22 h26 Z"/>
+      <path d="M540 680 l-13 22 h26 Z"/>
+      <path d="M540 620 l-13 22 h26 Z"/>
+    </g>
+    <!-- cold down the annulus, both sides -->
+    <g fill="#2E6FB0">
+      <path d="M452 560 l-13 -22 h26 Z"/>
+      <path d="M452 650 l-13 -22 h26 Z"/>
+      <path d="M452 740 l-13 -22 h26 Z"/>
+      <path d="M628 560 l-13 -22 h26 Z"/>
+      <path d="M628 650 l-13 -22 h26 Z"/>
+      <path d="M628 740 l-13 -22 h26 Z"/>
+    </g>
+  </g>
+
+  <!-- ANNOTATIONS -->
+  <g id="annotations" font-family="'Helvetica Neue', Arial, sans-serif">
+    <!-- title block -->
+    <text x="70" y="120" font-size="40" font-weight="700" fill="#243240">SMALL MODULAR REACTOR</text>
+    <text x="72" y="156" font-size="20" letter-spacing="2" fill="#5B6B7E">INTEGRAL PWR &#183; CUTAWAY CROSS-SECTION</text>
+
+    <!-- right-side leaders -->
+    <g stroke="#243240" stroke-width="1.4" fill="#243240">
+      <g fill="none">
+        <path d="M547 130 L 812 232"/>
+        <path d="M600 350 L 812 322"/>
+        <path d="M636 560 L 812 472"/>
+        <path d="M666 720 L 812 662"/>
+        <path d="M610 858 L 812 858"/>
+        <path d="M718 980 L 812 1012"/>
+      </g>
+      <circle cx="547" cy="130" r="3.5"/><circle cx="600" cy="350" r="3.5"/>
+      <circle cx="636" cy="560" r="3.5"/><circle cx="666" cy="720" r="3.5"/>
+      <circle cx="610" cy="858" r="3.5"/><circle cx="718" cy="980" r="3.5"/>
+    </g>
+    <g font-size="23" fill="#243240">
+      <text x="822" y="238">Control-rod drives</text>
+      <text x="822" y="328">Pressurizer</text>
+      <text x="822" y="478">Steam generator</text>
+      <text x="822" y="668">Reactor pressure vessel</text>
+      <text x="822" y="864" font-weight="700">Reactor core</text>
+      <text x="822" y="1018">Containment vessel</text>
+    </g>
+
+    <!-- coolant legend, bottom-left -->
+    <g font-size="21" fill="#243240">
+      <rect x="72" y="1040" width="26" height="14" rx="3" fill="#E2563B"/>
+      <text x="108" y="1052">Hot coolant (rising)</text>
+      <rect x="72" y="1072" width="26" height="14" rx="3" fill="#2E6FB0"/>
+      <text x="108" y="1084">Cold coolant (returning)</text>
+    </g>
+  </g>
+</svg>

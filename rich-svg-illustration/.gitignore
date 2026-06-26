@@ -1,0 +1,13 @@
+# Harness dependencies (installed via `npm install` / `pip install`)
+node_modules/
+package-lock.json
+
+# Python cruft
+__pycache__/
+*.pyc
+.venv/
+
+# Generated output artifacts (the skill writes these at runtime).
+# The bundled reference example under references/examples/ is intentionally
+# committed and is NOT ignored.
+/artifacts/

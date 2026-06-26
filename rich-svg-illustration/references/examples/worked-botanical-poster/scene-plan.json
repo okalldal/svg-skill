@@ -1,0 +1,50 @@
+{
+  "canvas": { "width": 1200, "height": 1600, "viewBox": "0 0 1200 1600", "aspect": "3:4" },
+  "intent": {
+    "subject": "museum-style botanical poster of a fictional alpine flower",
+    "mood": "elegant, scientific, vintage print",
+    "audience": "decorative poster / editorial illustration",
+    "style": "engraved-vector with limited palette and annotations"
+  },
+  "composition": {
+    "focal_point": "the flowering stem rising up the center of the plate",
+    "camera": "flat botanical-plate elevation",
+    "depth_layers": ["paper", "border", "roots", "stem-leaves", "flower", "pollinators", "labels"]
+  },
+  "palette": {
+    "paper": ["#F4EFE3"],
+    "primary": ["#3E5C3A", "#6E8B5B", "#B4476E"],
+    "accent": ["#E0A33E", "#7A5230"],
+    "neutral": ["#2C2A26", "#8A8A7E"]
+  },
+  "objects": [
+    { "id": "paper", "layer": "paper", "bbox": [0, 0, 1200, 1600],
+      "visual_goal": "warm aged-paper background with faint texture",
+      "svg_strategy": "rect fill + low-opacity speckle pattern" },
+    { "id": "plate-border", "layer": "border", "bbox": [60, 60, 1080, 1480],
+      "visual_goal": "decorative double-rule frame like an old plate",
+      "svg_strategy": "nested rects with thin/thick strokes and corner motifs" },
+    { "id": "root-system", "layer": "roots", "bbox": [480, 1180, 280, 320],
+      "visual_goal": "fibrous roots anchoring the plant, finer detail",
+      "svg_strategy": "tapered paths branching, consistent line weight" },
+    { "id": "stem-leaves", "layer": "stem-leaves", "bbox": [520, 520, 220, 700],
+      "visual_goal": "central stem with alternating serrated leaves",
+      "svg_strategy": "stem path + reusable leaf <symbol> mirrored and scaled" },
+    { "id": "alpine-flower", "layer": "flower", "bbox": [440, 360, 320, 280],
+      "visual_goal": "the focal bloom, highest detail and the magenta accent",
+      "svg_strategy": "radial petal arrangement via rotated <use>, radial-gradient center" },
+    { "id": "pollinators", "layer": "pollinators", "bbox": [300, 420, 600, 320],
+      "visual_goal": "a bee and a butterfly adding life and scale",
+      "svg_strategy": "small detailed groups, accent gold, placed off the central axis" },
+    { "id": "annotations", "layer": "labels", "bbox": [120, 380, 960, 1100],
+      "visual_goal": "tasteful latin-name labels and a few leader lines",
+      "svg_strategy": "<text> in a serif stack with thin leader paths, used sparingly" }
+  ],
+  "acceptance_criteria": [
+    "coherent vintage palette on warm paper",
+    "detailed but organized groups, no clutter",
+    "flower is the clear focal point",
+    "passes XML and id validation; includes title and desc",
+    "renders cleanly at thumbnail and full poster size"
+  ]
+}

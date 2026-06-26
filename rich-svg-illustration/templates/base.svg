@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Starter skeleton for a rich SVG illustration.
+  Replace the placeholders, keep the semantic layer structure, and give every
+  major planned object an id that matches scene-plan.json.
+-->
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1600 1200"
+     width="1600" height="1200"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Replace with a short, specific title</title>
+  <desc id="desc">Replace with one sentence describing the scene for accessibility.</desc>
+
+  <!-- Reusable definitions: gradients, patterns, symbols, masks, clip paths, filters -->
+  <defs>
+    <linearGradient id="sky-gradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DDEEFF"/>
+      <stop offset="1" stop-color="#F7FAFF"/>
+    </linearGradient>
+    <!-- Define a motif once, then <use> it many times to keep the file lean. -->
+    <symbol id="window" viewBox="0 0 10 14">
+      <rect width="10" height="14" rx="1.5" fill="#FCE9A8"/>
+    </symbol>
+  </defs>
+
+  <!-- Background: large flat/gradient shapes, sky, distant skyline -->
+  <g id="background">
+    <rect x="0" y="0" width="1600" height="1200" fill="url(#sky-gradient)"/>
+  </g>
+
+  <!-- Midground: secondary subjects, supporting structures -->
+  <g id="midground" aria-hidden="true">
+  </g>
+
+  <!-- Foreground: the focal subject, highest detail -->
+  <g id="foreground">
+  </g>
+
+  <!-- Fine details and texture; keep local to focal areas -->
+  <g id="details" aria-hidden="true">
+  </g>
+
+  <!-- Labels / annotations, only where they earn their place -->
+  <g id="labels">
+  </g>
+</svg>

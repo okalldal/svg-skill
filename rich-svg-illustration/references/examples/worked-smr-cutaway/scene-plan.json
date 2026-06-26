@@ -1,0 +1,56 @@
+{
+  "canvas": { "width": 1400, "height": 1200, "viewBox": "0 0 1400 1200", "aspect": "7:6" },
+  "intent": {
+    "subject": "cutaway cross-section of a small modular nuclear reactor (integral PWR)",
+    "mood": "clean, technical, accurate-looking but stylized",
+    "audience": "explainer blog post hero / diagram",
+    "style": "flat technical illustration with cross-section shading and labels"
+  },
+  "composition": {
+    "focal_point": "the reactor core glowing warm at the base of the pressure vessel",
+    "camera": "front cross-section (cutaway), reactor on the left, labels on the right",
+    "depth_layers": ["background", "containment", "internals", "flow", "labels"]
+  },
+  "palette": {
+    "background": ["#EEF2F6", "#D9E2EC"],
+    "steel": ["#5B6B7E", "#8A9AAC"],
+    "primary": ["#34495E", "#7C8FA3", "#243240"],
+    "hot": ["#E2563B", "#F2A93B"],
+    "cold": ["#2E6FB0", "#6FB0E0"],
+    "accent": ["#3FB6A8"]
+  },
+  "objects": [
+    { "id": "containment-vessel", "layer": "containment", "bbox": [360, 170, 360, 880],
+      "visual_goal": "outer steel containment capsule, shown in cutaway with wall thickness",
+      "svg_strategy": "rounded-capsule path + inset inner wall, steel gradient, cut-edge highlight" },
+    { "id": "pressure-vessel", "layer": "internals", "bbox": [414, 250, 252, 720],
+      "visual_goal": "reactor pressure vessel nested inside containment",
+      "svg_strategy": "smaller capsule with lighter interior cavity" },
+    { "id": "reactor-core", "layer": "internals", "bbox": [465, 780, 150, 150],
+      "visual_goal": "the focal core: hatched fuel assemblies glowing warm",
+      "svg_strategy": "block of vertical fuel-rod bars with a warm radial glow behind" },
+    { "id": "steam-generator", "layer": "internals", "bbox": [432, 420, 216, 230],
+      "visual_goal": "integral helical steam-generator coils flanking the riser",
+      "svg_strategy": "two columns of stacked coil ellipses, teal/copper" },
+    { "id": "pressurizer", "layer": "internals", "bbox": [470, 280, 140, 110],
+      "visual_goal": "pressurizer dome at the top of the vessel with a water line",
+      "svg_strategy": "dome path + wavy fill line, small steam dots" },
+    { "id": "control-rods", "layer": "internals", "bbox": [470, 150, 140, 640],
+      "visual_goal": "control-rod drives entering the top, rods reaching toward the core",
+      "svg_strategy": "drive housings on the dome + vertical rod lines down the centerline" },
+    { "id": "coolant-flow", "layer": "flow", "bbox": [414, 280, 252, 690],
+      "visual_goal": "hot coolant rising up the center, cold returning down the sides",
+      "svg_strategy": "red up-arrows on the riser, blue down-arrows in the annulus" },
+    { "id": "annotations", "layer": "labels", "bbox": [40, 150, 1320, 1000],
+      "visual_goal": "clean leader-line labels for each major component + a title",
+      "svg_strategy": "thin leader lines to each part, sans-serif labels, title block" }
+  ],
+  "acceptance_criteria": [
+    "standalone valid SVG, no external assets",
+    "reads as a reactor cross-section: containment > pressure vessel > core",
+    "core is the obvious focal point (warm against cool steel)",
+    "every major component is labeled with a leader line that touches it",
+    "no external assets; includes title and desc",
+    "legible at 280px and at full size"
+  ]
+}

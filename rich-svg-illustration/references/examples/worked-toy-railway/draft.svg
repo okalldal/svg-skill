@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Toy railway city at golden hour</title>
+  <desc id="desc">A bright red toy train crosses an arched bridge over calm water,
+    in front of a small blue city skyline under a warm golden-hour sky.</desc>
+
+  <defs>
+    <linearGradient id="sky-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BFE0FF"/>
+      <stop offset="0.65" stop-color="#FFE9C7"/>
+      <stop offset="1" stop-color="#FFD8A8"/>
+    </linearGradient>
+    <radialGradient id="sun-grad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF6D8"/>
+      <stop offset="0.5" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#FFE08A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9CD3F0"/>
+      <stop offset="1" stop-color="#5BA8D6"/>
+    </linearGradient>
+    <linearGradient id="train-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0433A"/>
+      <stop offset="1" stop-color="#C21D1D"/>
+    </linearGradient>
+    <symbol id="tower-window" viewBox="0 0 12 16">
+      <rect width="12" height="16" rx="2" fill="#FCE9A8"/>
+    </symbol>
+    <symbol id="car-window" viewBox="0 0 40 34">
+      <rect width="40" height="34" rx="6" fill="#EAF6FF"/>
+      <rect width="40" height="12" rx="6" fill="#CDEAFB"/>
+    </symbol>
+    <clipPath id="water-clip"><rect x="0" y="880" width="1600" height="320"/></clipPath>
+  </defs>
+
+  <!-- BACKGROUND -->
+  <g id="background">
+    <rect id="sky" x="0" y="0" width="1600" height="900" fill="url(#sky-grad)"/>
+    <g id="sun">
+      <circle cx="1260" cy="270" r="200" fill="url(#sun-grad)"/>
+      <circle cx="1260" cy="270" r="86" fill="#FFF2C2"/>
+    </g>
+  </g>
+
+  <!-- MIDGROUND -->
+  <g id="midground">
+    <g id="city-skyline" fill="#5C8FD6">
+      <g>
+        <rect x="120" y="520" width="150" height="380" fill="#6E9BDD"/>
+        <use href="#tower-window" x="150" y="560" width="14" height="18"/>
+        <use href="#tower-window" x="188" y="560" width="14" height="18"/>
+        <use href="#tower-window" x="226" y="560" width="14" height="18"/>
+        <use href="#tower-window" x="150" y="620" width="14" height="18"/>
+        <use href="#tower-window" x="188" y="620" width="14" height="18"/>
+        <use href="#tower-window" x="226" y="620" width="14" height="18"/>
+      </g>
+      <rect x="300" y="430" width="170" height="470" fill="#4F83CE"/>
+      <use href="#tower-window" x="332" y="470" width="14" height="18"/>
+      <use href="#tower-window" x="372" y="470" width="14" height="18"/>
+      <use href="#tower-window" x="412" y="470" width="14" height="18"/>
+      <use href="#tower-window" x="332" y="540" width="14" height="18"/>
+      <use href="#tower-window" x="372" y="540" width="14" height="18"/>
+      <use href="#tower-window" x="412" y="540" width="14" height="18"/>
+      <rect x="500" y="560" width="200" height="340" fill="#6E9BDD"/>
+      <rect x="980" y="470" width="160" height="430" fill="#4F83CE"/>
+      <use href="#tower-window" x="1010" y="510" width="14" height="18"/>
+      <use href="#tower-window" x="1050" y="510" width="14" height="18"/>
+      <use href="#tower-window" x="1090" y="510" width="14" height="18"/>
+      <rect x="1230" y="540" width="180" height="360" fill="#6E9BDD"/>
+    </g>
+
+    <rect id="water" x="0" y="880" width="1600" height="320" fill="url(#water-grad)"/>
+    <g id="water-reflections" clip-path="url(#water-clip)" stroke="#EAF6FF" stroke-opacity="0.5" stroke-width="6" stroke-linecap="round">
+      <line x1="240" y1="940" x2="360" y2="940"/>
+      <line x1="520" y1="1000" x2="700" y2="1000"/>
+      <line x1="900" y1="960" x2="1040" y2="960"/>
+      <line x1="1180" y1="1020" x2="1320" y2="1020"/>
+    </g>
+  </g>
+
+  <!-- BRIDGE -->
+  <g id="bridge">
+    <rect x="360" y="820" width="880" height="56" rx="8" fill="#B5895E"/>
+    <rect x="360" y="820" width="880" height="14" rx="6" fill="#CDA176"/>
+    <path d="M430 876 q90 -120 200 0 Z" fill="#9C7048"/>
+    <path d="M700 876 q90 -120 200 0 Z" fill="#9C7048"/>
+    <path d="M970 876 q90 -120 200 0 Z" fill="#9C7048"/>
+    <rect x="360" y="876" width="14" height="120" fill="#9C7048"/>
+    <rect x="1226" y="876" width="14" height="120" fill="#9C7048"/>
+  </g>
+
+  <!-- FOREGROUND FOCAL: TRAIN -->
+  <g id="red-toy-train" transform="translate(520,690)">
+    <g id="smoke" fill="#E9EEF3">
+      <circle cx="40" cy="-36" r="20"/>
+      <circle cx="74" cy="-66" r="26"/>
+      <circle cx="120" cy="-92" r="32"/>
+    </g>
+    <!-- engine -->
+    <rect x="0" y="40" width="150" height="92" rx="16" fill="url(#train-grad)"/>
+    <rect x="14" y="0" width="48" height="56" rx="8" fill="#C21D1D"/>
+    <rect x="0" y="40" width="150" height="16" fill="#F2B5B0" opacity="0.6"/>
+    <use href="#car-window" x="84" y="56" width="48" height="40"/>
+    <!-- carriages -->
+    <rect x="168" y="52" width="130" height="80" rx="14" fill="url(#train-grad)"/>
+    <use href="#car-window" x="186" y="66" width="40" height="34"/>
+    <use href="#car-window" x="238" y="66" width="40" height="34"/>
+    <rect x="316" y="52" width="130" height="80" rx="14" fill="url(#train-grad)"/>
+    <use href="#car-window" x="334" y="66" width="40" height="34"/>
+    <use href="#car-window" x="386" y="66" width="40" height="34"/>
+    <!-- coupling lines -->
+    <rect x="150" y="104" width="20" height="8" fill="#2B2D42"/>
+    <rect x="298" y="104" width="20" height="8" fill="#2B2D42"/>
+    <!-- wheels -->
+    <g fill="#2B2D42">
+      <circle cx="40" cy="140" r="26"/><circle cx="116" cy="140" r="26"/>
+      <circle cx="210" cy="140" r="22"/><circle cx="270" cy="140" r="22"/>
+      <circle cx="358" cy="140" r="22"/><circle cx="418" cy="140" r="22"/>
+    </g>
+    <g fill="#F9C74F">
+      <circle cx="40" cy="140" r="9"/><circle cx="116" cy="140" r="9"/>
+      <circle cx="210" cy="140" r="8"/><circle cx="270" cy="140" r="8"/>
+      <circle cx="358" cy="140" r="8"/><circle cx="418" cy="140" r="8"/>
+    </g>
+  </g>
+
+  <!-- FOREGROUND GROUND -->
+  <g id="foreground" aria-hidden="true">
+    <rect id="foreground-grass" x="0" y="1040" width="1600" height="160" fill="#43AA8B"/>
+    <rect x="0" y="1040" width="1600" height="12" fill="#58C39E"/>
+  </g>
+</svg>

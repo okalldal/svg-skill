@@ -1,0 +1,58 @@
+{
+  "svg": "references/examples/worked-smr-cutaway/final.svg",
+  "steps": {
+    "validate": {
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "info": [
+        "All 8 planned object IDs are present in the SVG.",
+        "108 elements, 16 unique IDs, 9 named groups."
+      ],
+      "stats": {
+        "elements": 108,
+        "unique_ids": 16,
+        "named_groups": 9,
+        "has_title": true,
+        "has_desc": true
+      }
+    },
+    "render": {
+      "ok": true,
+      "output": "references/examples/worked-smr-cutaway/preview.png",
+      "width": 1400,
+      "height": 1200,
+      "bytes": 259837
+    },
+    "inspect": {
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "info": [
+        "1400x1200px, background~(230, 236, 243), coverage 13.0%, 88 colors, contrast 227/255."
+      ],
+      "metrics": {
+        "width": 1400,
+        "height": 1200,
+        "background_rgba": [
+          230,
+          236,
+          243,
+          255
+        ],
+        "coverage": 0.1297,
+        "color_count": 88,
+        "contrast": 227.4,
+        "edge_density": {
+          "top": 0.0,
+          "bottom": 0.0,
+          "left": 0.0,
+          "right": 0.0
+        }
+      }
+    }
+  },
+  "ok": true,
+  "errors": [],
+  "warnings": []
+}

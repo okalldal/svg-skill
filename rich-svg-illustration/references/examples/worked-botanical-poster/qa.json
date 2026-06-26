@@ -1,0 +1,58 @@
+{
+  "svg": "references/examples/worked-botanical-poster/final.svg",
+  "steps": {
+    "validate": {
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "info": [
+        "All 7 planned object IDs are present in the SVG.",
+        "103 elements, 15 unique IDs, 8 named groups."
+      ],
+      "stats": {
+        "elements": 103,
+        "unique_ids": 15,
+        "named_groups": 8,
+        "has_title": true,
+        "has_desc": true
+      }
+    },
+    "render": {
+      "ok": true,
+      "output": "references/examples/worked-botanical-poster/preview.png",
+      "width": 1200,
+      "height": 1600,
+      "bytes": 196043
+    },
+    "inspect": {
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "info": [
+        "1200x1600px, background~(242, 235, 221), coverage 9.2%, 80 colors, contrast 233/255."
+      ],
+      "metrics": {
+        "width": 1200,
+        "height": 1600,
+        "background_rgba": [
+          242,
+          235,
+          221,
+          255
+        ],
+        "coverage": 0.0923,
+        "color_count": 80,
+        "contrast": 233.0,
+        "edge_density": {
+          "top": 0.0,
+          "bottom": 0.0,
+          "left": 0.0,
+          "right": 0.0
+        }
+      }
+    }
+  },
+  "ok": true,
+  "errors": [],
+  "warnings": []
+}
