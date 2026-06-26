@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "folder": "references/examples/worked-botanical-poster",
+  "errors": [],
+  "files": {
+    "brief.md": {
+      "exists": true,
+      "bytes": 1300
+    },
+    "scene-plan.json": {
+      "exists": true,
+      "bytes": 2713
+    },
+    "final.svg": {
+      "exists": true,
+      "bytes": 6254
+    },
+    "final.png": {
+      "exists": true,
+      "bytes": 152977
+    },
+    "qa.json": {
+      "exists": true,
+      "bytes": 1282
+    },
+    "notes.md": {
+      "exists": true,
+      "bytes": 2286
+    },
+    "draft.svg": {
+      "exists": true,
+      "bytes": 8230
+    },
+    "preview.png": {
+      "exists": true,
+      "bytes": 196043
+    }
+  },
+  "qa": {
+    "passes": true,
+    "open_issues": 0
+  }
+}

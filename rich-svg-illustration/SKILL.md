@@ -38,8 +38,11 @@ Create an output folder `artifacts/<short-slug>/` containing:
 | `final.png` | final rendered preview |
 | `notes.md` | composition rationale, trade-offs, edit points |
 
-A complete reference artifact lives in
-`references/examples/worked-toy-railway/` — read it to see the target output.
+Three complete reference artifacts show the target output — read the one closest
+to the brief:
+- `references/examples/worked-toy-railway/` — bright illustrative hero scene
+- `references/examples/worked-botanical-poster/` — dense, annotated print poster
+- `references/examples/worked-smr-cutaway/` — technical cross-section diagram
 
 ## Workflow
 

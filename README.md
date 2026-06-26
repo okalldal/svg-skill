@@ -37,9 +37,14 @@ full workflow. Highlights:
   reviews it against a rubric — the step a text-only model can't do for itself.
 - **References & templates** for composition, defs/reuse technique, the quality
   rubric, accessibility, and a JSON-Schema'd scene plan.
-- **A worked golden example**
-  ([`references/examples/worked-toy-railway/`](rich-svg-illustration/references/examples/worked-toy-railway/))
-  showing a complete, passing artifact.
+- **Three worked golden examples** — complete, passing artifacts spanning the
+  range of work the skill targets:
+  [toy-railway](rich-svg-illustration/references/examples/worked-toy-railway/)
+  (illustrative hero),
+  [botanical-poster](rich-svg-illustration/references/examples/worked-botanical-poster/)
+  (dense annotated print), and
+  [smr-cutaway](rich-svg-illustration/references/examples/worked-smr-cutaway/)
+  (technical cross-section).
 - **Evals** ([`rich-svg-illustration/evals/`](rich-svg-illustration/evals/))
   that grade produced artifacts on objective structure/process goals.
 

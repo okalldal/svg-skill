@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" width="1200" height="1600"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Botanical plate of a fictional alpine flower</title>
+  <desc id="desc">A vintage museum-style botanical poster of a fictional alpine flower
+    on warm paper: a magenta bloom atop a leafy stem with a fibrous root system,
+    a bee and a butterfly, latin annotations, and a decorative double-rule border.</desc>
+
+  <defs>
+    <pattern id="speckle" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="6" r="1.1" fill="#7A5230" fill-opacity="0.06"/>
+      <circle cx="18" cy="16" r="1.4" fill="#3E5C3A" fill-opacity="0.05"/>
+      <circle cx="11" cy="22" r="0.9" fill="#7A5230" fill-opacity="0.05"/>
+    </pattern>
+    <linearGradient id="petal-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D98AAE"/>
+      <stop offset="0.55" stop-color="#B4476E"/>
+      <stop offset="1" stop-color="#8E2F56"/>
+    </linearGradient>
+    <radialGradient id="flower-center" cx="0.42" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#F6E2A6"/>
+      <stop offset="0.6" stop-color="#E0A33E"/>
+      <stop offset="1" stop-color="#B97C26"/>
+    </radialGradient>
+    <linearGradient id="leaf-grad" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#6E8B5B"/>
+      <stop offset="1" stop-color="#3E5C3A"/>
+    </linearGradient>
+    <path id="petal" d="M0 0 C -26 -46 -22 -118 0 -156 C 22 -118 26 -46 0 0 Z" fill="url(#petal-grad)"
+          stroke="#8E2F56" stroke-width="1.2" stroke-opacity="0.5"/>
+    <g id="leaf">
+      <path d="M0 0 C 44 -36 116 -32 158 -6 C 104 16 42 24 0 0 Z" fill="url(#leaf-grad)"
+            stroke="#33502F" stroke-width="1.5"/>
+      <path d="M8 -1 Q 84 -10 150 -6" fill="none" stroke="#33502F" stroke-width="1.6" stroke-opacity="0.7"/>
+      <path d="M40 -2 Q 60 -16 78 -22 M70 1 Q 92 -10 110 -12" fill="none"
+            stroke="#33502F" stroke-width="1" stroke-opacity="0.45"/>
+    </g>
+  </defs>
+
+  <!-- PAPER -->
+  <g id="paper">
+    <rect x="0" y="0" width="1200" height="1600" fill="#F4EFE3"/>
+    <rect x="0" y="0" width="1200" height="1600" fill="url(#speckle)"/>
+    <rect x="0" y="0" width="1200" height="420" fill="#EFE7D6" opacity="0.5"/>
+  </g>
+
+  <!-- DECORATIVE BORDER -->
+  <g id="plate-border" fill="none" stroke="#2C2A26" aria-hidden="true">
+    <rect x="56" y="56" width="1088" height="1488" stroke-width="3"/>
+    <rect x="72" y="72" width="1056" height="1456" stroke-width="1.2"/>
+    <g fill="#7A5230" stroke="none">
+      <path d="M56 56 l34 0 l-34 34 Z"/>
+      <path d="M1144 56 l-34 0 l34 34 Z"/>
+      <path d="M56 1544 l34 0 l-34 -34 Z"/>
+      <path d="M1144 1544 l-34 0 l34 -34 Z"/>
+    </g>
+  </g>
+
+  <!-- STEM + LEAVES -->
+  <g id="stem-leaves">
+    <path d="M600 540 C 594 760 610 980 600 1190" fill="none" stroke="#4A6B43"
+          stroke-width="13" stroke-linecap="round"/>
+    <path d="M596 560 C 590 760 604 980 596 1180" fill="none" stroke="#6E8B5B"
+          stroke-width="3.5" stroke-linecap="round" stroke-opacity="0.8"/>
+    <use href="#leaf" transform="translate(602,690) rotate(8) scale(1.05)"/>
+    <use href="#leaf" transform="translate(598,820) rotate(186) scale(0.95)"/>
+    <use href="#leaf" transform="translate(604,950) rotate(14) scale(0.85)"/>
+    <use href="#leaf" transform="translate(596,1066) rotate(192) scale(0.78)"/>
+  </g>
+
+  <!-- ROOT SYSTEM -->
+  <g id="root-system" fill="none" stroke="#7A5230" stroke-linecap="round">
+    <path d="M600 1186 C 596 1290 614 1360 602 1442" stroke-width="13"/>
+    <path d="M600 1226 C 542 1272 504 1346 476 1424" stroke-width="7"/>
+    <path d="M602 1262 C 664 1306 702 1374 732 1438" stroke-width="7"/>
+    <path d="M600 1308 C 562 1342 544 1392 532 1442" stroke-width="4.5"/>
+    <path d="M602 1330 C 646 1360 666 1402 678 1444" stroke-width="4.5"/>
+    <g stroke-width="2.5" stroke-opacity="0.8">
+      <path d="M476 1424 q -22 16 -34 38"/>
+      <path d="M732 1438 q 20 12 30 32"/>
+      <path d="M602 1442 q -16 14 -20 30"/>
+      <path d="M602 1442 q 16 14 22 28"/>
+      <path d="M532 1442 q -16 8 -22 24"/>
+    </g>
+  </g>
+
+  <!-- FOCAL: ALPINE FLOWER -->
+  <g id="alpine-flower" transform="translate(600,452)">
+    <!-- back ring (smaller, deeper, offset) -->
+    <g transform="scale(0.72)" opacity="0.92">
+      <use href="#petal" transform="rotate(20)"/>
+      <use href="#petal" transform="rotate(60)"/>
+      <use href="#petal" transform="rotate(100)"/>
+      <use href="#petal" transform="rotate(140)"/>
+      <use href="#petal" transform="rotate(180)"/>
+      <use href="#petal" transform="rotate(220)"/>
+      <use href="#petal" transform="rotate(260)"/>
+      <use href="#petal" transform="rotate(300)"/>
+      <use href="#petal" transform="rotate(340)"/>
+    </g>
+    <!-- front ring -->
+    <use href="#petal" transform="rotate(0)"/>
+    <use href="#petal" transform="rotate(40)"/>
+    <use href="#petal" transform="rotate(80)"/>
+    <use href="#petal" transform="rotate(120)"/>
+    <use href="#petal" transform="rotate(160)"/>
+    <use href="#petal" transform="rotate(200)"/>
+    <use href="#petal" transform="rotate(240)"/>
+    <use href="#petal" transform="rotate(280)"/>
+    <use href="#petal" transform="rotate(320)"/>
+    <!-- center -->
+    <circle r="40" fill="url(#flower-center)" stroke="#9A6A1E" stroke-width="1.5"/>
+    <g fill="#7A5230">
+      <circle cx="0" cy="-22" r="3"/><circle cx="19" cy="-11" r="3"/>
+      <circle cx="22" cy="6" r="3"/><circle cx="11" cy="20" r="3"/>
+      <circle cx="-11" cy="20" r="3"/><circle cx="-22" cy="6" r="3"/>
+      <circle cx="-19" cy="-11" r="3"/><circle cx="0" cy="0" r="4"/>
+    </g>
+  </g>
+
+  <!-- POLLINATORS -->
+  <g id="pollinators">
+    <!-- bee, upper-left -->
+    <g transform="translate(350,372) rotate(-18)">
+      <ellipse cx="40" cy="0" rx="20" ry="13" fill="#EAF0F2" fill-opacity="0.85" stroke="#9AA7B8" stroke-width="1"/>
+      <ellipse cx="14" cy="6" rx="20" ry="13" fill="#EAF0F2" fill-opacity="0.85" stroke="#9AA7B8" stroke-width="1"/>
+      <ellipse cx="0" cy="0" rx="26" ry="17" fill="#E0A33E" stroke="#2C2A26" stroke-width="1.5"/>
+      <path d="M-12 -13 A 26 17 0 0 0 -12 13" fill="#2C2A26"/>
+      <path d="M2 -16 A 26 17 0 0 0 2 16" fill="none" stroke="#2C2A26" stroke-width="6"/>
+      <path d="M16 -13 A 26 17 0 0 0 16 13" fill="none" stroke="#2C2A26" stroke-width="6"/>
+      <circle cx="-24" cy="0" r="8" fill="#2C2A26"/>
+    </g>
+    <!-- butterfly, right -->
+    <g transform="translate(852,548) rotate(10)">
+      <path d="M0 0 C -54 -64 -96 -54 -78 -8 C -92 28 -50 56 -6 14 Z" fill="#B4476E" stroke="#7A2A48" stroke-width="1.5"/>
+      <path d="M0 0 C 54 -64 96 -54 78 -8 C 92 28 50 56 6 14 Z" fill="#B4476E" stroke="#7A2A48" stroke-width="1.5"/>
+      <circle cx="-44" cy="-22" r="9" fill="#E0A33E"/>
+      <circle cx="44" cy="-22" r="9" fill="#E0A33E"/>
+      <circle cx="-40" cy="22" r="6" fill="#F6E2A6"/>
+      <circle cx="40" cy="22" r="6" fill="#F6E2A6"/>
+      <rect x="-3" y="-18" width="6" height="44" rx="3" fill="#2C2A26"/>
+      <path d="M0 -18 q -8 -14 -16 -18 M0 -18 q 8 -14 16 -18" fill="none" stroke="#2C2A26" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- ANNOTATIONS -->
+  <g id="annotations" fill="#2C2A26" font-family="Georgia, 'Times New Roman', serif">
+    <text x="600" y="150" text-anchor="middle" font-size="46" letter-spacing="10">ALPINE FLORA</text>
+    <text x="600" y="190" text-anchor="middle" font-size="20" letter-spacing="6" fill="#5C5648">MOUNTAIN BOTANICAL SERIES &#183; No. VII</text>
+    <g stroke="#2C2A26" stroke-width="1" fill="none" opacity="0.65">
+      <path d="M690 416 L 872 416"/>
+      <path d="M744 948 L 940 948"/>
+      <path d="M548 1336 L 372 1336"/>
+    </g>
+    <g font-size="22" font-style="italic">
+      <text x="882" y="422">corolla</text>
+      <text x="950" y="954">lamina</text>
+      <text x="362" y="1342" text-anchor="end">radix</text>
+    </g>
+    <text x="600" y="1500" text-anchor="middle" font-size="30" font-style="italic">Gentiana nivalis-aurea</text>
+    <text x="600" y="1528" text-anchor="middle" font-size="18" letter-spacing="3" fill="#5C5648">GOLDEN SNOW GENTIAN</text>
+  </g>
+</svg>
